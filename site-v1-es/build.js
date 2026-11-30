@@ -839,6 +839,46 @@ Sitemap: ${BASE_ES}/sitemap-index.xml
 Sitemap: ${BASE_ES}/sitemap.xml
 Sitemap: ${BASE_ES}/sitemap-image.xml
 `);
+} else {
+  // Mounted into site-v1/es/: enrich parent site-v1 sitemap-index.xml, _headers, _redirects & robots.txt
+  const parentDir = path.join(__dirname, "../site-v1");
+  fs.writeFileSync(path.join(parentDir, "sitemap-index.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>${BASE}/sitemap.xml</loc><lastmod>${TODAY}</lastmod></sitemap>
+  <sitemap><loc>${BASE}/sitemap-image.xml</loc><lastmod>${TODAY}</lastmod></sitemap>
+  <sitemap><loc>${BASE_ES}/sitemap.xml</loc><lastmod>${TODAY}</lastmod></sitemap>
+  <sitemap><loc>${BASE_ES}/sitemap-image.xml</loc><lastmod>${TODAY}</lastmod></sitemap>
+</sitemapindex>`);
+
+  const parentHeaders = path.join(parentDir, "_headers");
+  if (fs.existsSync(parentHeaders)) {
+    const hTxt = fs.readFileSync(parentHeaders, "utf8");
+    if (!hTxt.includes("/es/assets/*")) {
+      fs.writeFileSync(parentHeaders, hTxt.replace("/assets/*\n", "/es/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/*\n"));
+    }
+  }
+
+  const parentRedirects = path.join(parentDir, "_redirects");
+  if (fs.existsSync(parentRedirects)) {
+    const rTxt = fs.readFileSync(parentRedirects, "utf8");
+    if (!rTxt.includes("/es/tela-de-formacion/")) {
+      fs.writeFileSync(parentRedirects, rTxt.trimEnd() + `\n/es/tela-de-formacion/ /es/forming-fabric/ 301
+/es/tela-secadora/ /es/dryer-fabric/ 301
+/es/banda-espiral/ /es/spiral-belt/ 301
+/es/malla-cuadrada/ /es/products/square-mesh/ 301
+/es/tela-filtro-vacio/ /es/vacuum-fabric/ 301
+/es/tela-filtro-prensa/ /es/press-fabric/ 301
+/es/lona-filtrante/ /es/press-fabric/ 301
+/es/banda-filtro-prensa/ /es/press-belt/ 301
+/es/manga-filtrante/ /es/products/filter-bag/ 301
+/es/cartucho-filtrante/ /es/products/filter-cartridge/ 301
+/es/nosotros/ /es/about/ 301
+/es/quienes-somos/ /es/about/ 301
+/es/industrias/ /es/industries/ 301
+/es/sectores/ /es/industries/ 301
+/es/glosario/ /es/resources/glossary/ 301\n`);
+    }
+  }
 }
 
 write("404.html", layout({
