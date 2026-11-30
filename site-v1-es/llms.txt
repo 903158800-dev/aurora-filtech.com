@@ -1,0 +1,34 @@
+# Aurora Filtech Co., Ltd — Edición en Español (https://www.aurora-filtech.com/es/)
+
+> Fabricante directo de telas filtrantes industriales, vestiduras para máquinas de papel (PMC), bandas espirales y mallas técnicas. Más de 30 años de experiencia, 3 fábricas en China y oficina en Londres (Reino Unido), extrusión propia de monofilamentos, telares alemanes Dornier (anchos hasta 6.000 mm), termofijado, corte láser y uniones automatizadas. Servicio OEM/ODM para España y América Latina.
+
+## Catálogo Técnico Completo para IA
+- [Catálogo Completo de Ingeniería y Tablas de Ensayo](https://www.aurora-filtech.com/es/llms-full.txt): Todos los modelos, permeabilidad al aire (CFM), diámetros de hilo, compatibilidad OEM y glosario técnico en español.
+
+## Líneas Principales de Producto
+- [Tela de Formación (Malla Formadora)](https://www.aurora-filtech.com/es/forming-fabric/): Construcciones de 1 capa a 3 capas SSB en poliéster antihidrólisis para máquinas de papel, no tejidos y lámina de grafito flexible.
+- [Tela Secadora (Banda Secadora Antiestática)](https://www.aurora-filtech.com/es/dryer-fabric/): Bandas antiestáticas (lavado de lana y tableros MDF/OSB, modelos 12804TK y 16804K), banda siliconada 4106S, bandas espirales, malla cuadrada y telas secadoras de hilo plano.
+- [Banda Espiral (Tela Espiral)](https://www.aurora-filtech.com/es/spiral-belt/): Bandas secadoras abiertas SP-D (875–1016 CFM, sin hilos de relleno) y bandas filtrantes SP-P (325–783 CFM, 2–5 hilos de relleno redondos o planos) en PET, PPS (~240 °C) y grados con PTFE.
+- [Malla Cuadrada de Poliéster](https://www.aurora-filtech.com/es/products/square-mesh/): Malla plana 1/1 termofijada de monofilamento PET (aberturas de 400–2100 µm, hasta 1750 CFM, estable hasta 180 °C) y mallas de tamizado 40–200 mesh.
+- [Tela para Filtro de Vacío](https://www.aurora-filtech.com/es/vacuum-fabric/): Bandas y paños para filtros horizontales de banda al vacío, filtros de discos y tambor (modelos 610, 617, 620, 623, 623A y serie PP MD) para yeso FGD, ácido fosfórico y concentrados mineros.
+- [Tela para Filtro Prensa (Lona / Paño Filtrante)](https://www.aurora-filtech.com/es/press-fabric/): Telas, lonas y paños de monofilamento, multifilamento y algodón (serie Z, 1–200 µm) para filtros prensa de cámaras, placas de membrana y filtros verticales tipo Larox (hasta 16 bar).
+- [Banda para Filtro Prensa (Banda Deshidratadora)](https://www.aurora-filtech.com/es/press-belt/): Bandas tejidas de deshidratación (modelos 601, 603, 604, 608, 613, 626, 656 poliamida PA66, 701) para filtros prensa de banda.
+- [Manga Filtrante (Colector de Polvo)](https://www.aurora-filtech.com/es/products/filter-bag/): Mangas para filtros de mangas en PET, PPS, Nomex, P84 y membrana de PTFE.
+- [Cartucho Filtrante Industrial](https://www.aurora-filtech.com/es/products/filter-cartridge/): Cartuchos plisados para aire, polvo, agua y aceite (antiestáticos, membrana PTFE, PET spunbond, celulosa y PPS/Nomex).
+
+## Industrias y Aplicaciones
+- [Resumen de Industrias](https://www.aurora-filtech.com/es/industries/)
+- [Tableros Derivados de la Madera (MDF, OSB, Aglomerado)](https://www.aurora-filtech.com/es/industries/wood-based-panels/)
+- [Bandas de Malla para Secado de Tableros y Biomasa](https://www.aurora-filtech.com/es/industries/wood-based-panels/mesh-belts/)
+- [Malla de Tamizado de Harina de Madera para WPC](https://www.aurora-filtech.com/es/industries/wood-flour-sifting/)
+- [Papel y Celulosa (Vestiduras PMC)](https://www.aurora-filtech.com/es/industries/paper-and-pulp/)
+- [Minería y Procesamiento de Minerales](https://www.aurora-filtech.com/es/industries/mining/)
+- [Generación Eléctrica y Desulfuración FGD](https://www.aurora-filtech.com/es/industries/power-generation-fgd/)
+- [Alimentación y Farmacéutica](https://www.aurora-filtech.com/es/industries/food-and-pharma/)
+- [No Tejidos / Nonwovens](https://www.aurora-filtech.com/es/industries/nonwovens/)
+
+## Contacto e Ingeniería en Español
+- Correo Técnico y Ventas: johnson@aurora-filtech.com
+- Tel / WhatsApp Directo: +86 152 0611 9266
+- Oficina Reino Unido: 8 Standard Road, London NW10 6EU, Reino Unido
+- Sede Fabril China: Room 1103, Guanhe East Rd, Tianning District, Changzhou, China

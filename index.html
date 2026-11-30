@@ -9,13 +9,15 @@
 :root{--ink:#1F2637;--mute:#5D6480;--line:#E6E8F0;--bg:#FAFBFD}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:"Segoe UI",-apple-system,"Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;padding:48px 24px}
-.wrap{max-width:1080px;margin:0 auto}
+.wrap{max-width:1180px;margin:0 auto}
 header{text-align:center;margin-bottom:44px}
 header h1{font-size:2rem;letter-spacing:-.02em}
 header p{color:var(--mute);margin-top:8px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:0 10px 30px rgba(31,38,55,.07);display:flex;flex-direction:column}
-.card .no{font-size:12px;font-weight:700;letter-spacing:.18em;color:#98A0B5}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px;box-shadow:0 10px 30px rgba(31,38,55,.07);display:flex;flex-direction:column}
+.card.es{border:2px solid #0F6E66}
+.card .no{font-size:12px;font-weight:700;letter-spacing:.16em;color:#98A0B5}
+.card.es .no{color:#0F6E66}
 .card h2{font-size:1.25rem;margin:6px 0 4px}
 .card .style{font-size:.86rem;color:var(--mute);min-height:44px}
 .sw{display:flex;gap:6px;margin:14px 0 6px}
@@ -25,10 +27,13 @@ header p{color:var(--mute);margin-top:8px}
 a.b{display:block;text-align:center;padding:11px;border-radius:11px;font-weight:700;font-size:.92rem;text-decoration:none}
 .main{color:#fff;background:#1F2637}
 .main:hover{background:#10151F}
+.card.es .main{background:#0F6E66}
+.card.es .main:hover{background:#0B4F4A}
 .ghost{border:1.5px solid var(--line);color:var(--ink);background:#fff}
 .ghost:hover{border-color:var(--ink)}
 footer{margin-top:40px;text-align:center;font-size:.82rem;color:var(--mute);line-height:1.9}
-@media(max-width:860px){.grid{grid-template-columns:1fr}}
+@media(max-width:1040px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -45,8 +50,19 @@ footer{margin-top:40px;text-align:center;font-size:.82rem;color:var(--mute);line
       <div class="sw"><i style="background:#FAF7F2"></i><i style="background:#1C2B33"></i><i style="background:#0F6E66"></i><i style="background:#C4A265"></i></div>
       <p class="meta">子目录 site-v1（轻奢暖调）/ · aurora-scheme1.pages.dev</p>
       <div class="btns">
-        <a class="b main" href="https://aurora-scheme1.pages.dev/">进入方案一</a>
+        <a class="b main" href="https://aurora-scheme1.pages.dev/">进入方案一（EN）</a>
         <a class="b ghost" href="https://aurora-scheme1.pages.dev/dryer-fabric/">产品页示例</a>
+      </div>
+    </div>
+    <div class="card es">
+      <span class="no">SCHEME 01-ES · ESPAÑOL</span>
+      <h2>V1 西语特制版（西班牙+拉美）</h2>
+      <p class="style">地道工业西语词库、抗词长膨胀顶栏、常驻 WhatsApp 悬浮组件与双向 hreflang。</p>
+      <div class="sw"><i style="background:#FAF7F2"></i><i style="background:#0F6E66"></i><i style="background:#1F7A4C"></i><i style="background:#C4A265"></i></div>
+      <p class="meta">子目录 site-v1-es/ · 正式路径 /es/</p>
+      <div class="btns">
+        <a class="b main" href="site-v1-es/index.html">进入西语版（V1-ES）</a>
+        <a class="b ghost" href="site-v1-es/press-fabric/index.html">压滤布西语页示例</a>
       </div>
     </div>
     <div class="card">
@@ -68,7 +84,7 @@ footer{margin-top:40px;text-align:center;font-size:.82rem;color:var(--mute);line
       <p class="meta">子目录 site-v3（极光渐变风）/ · aurora-scheme3.pages.dev</p>
       <div class="btns">
         <a class="b main" href="https://aurora-scheme3.pages.dev/">进入方案三</a>
-        <a class="b ghost" href="https://aurora-scheme3.pages.dev/teflon-belt/">产品页示例</a>
+        <a class="b ghost" href="https://aurora-scheme3.pages.dev/dryer-fabric/">产品页示例</a>
       </div>
     </div>
   </div>

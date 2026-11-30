@@ -1,0 +1,365 @@
+# Aurora Filtech Co., Ltd — Catálogo Técnico Completo y Referencia de Ingeniería (Español)
+
+Actualizado: 2026-11-30 | Web: https://www.aurora-filtech.com/es/ | Correo: johnson@aurora-filtech.com | WhatsApp: +86 152 0611 9266
+
+> Fabricante directo de vestiduras para máquinas de papel (PMC), telas filtrantes industriales, bandas espirales, mallas cuadradas y medios de captación de polvo. 30+ años de experiencia, 3 plantas propias, extrusión de monofilamentos, telares alemanes Dornier hasta 6.000 mm de ancho, termofijado, corte láser y empalmes automatizados. Gestión de calidad ISO 9001, suministro OEM/ODM directo para España, México, Chile, Perú, Colombia, Argentina y todo el mundo.
+
+
+## Especificaciones de Producto y Datos de Ensayo en Fábrica
+
+### Tela de Formación (Malla Formadora)
+
+- URL Canónica: https://www.aurora-filtech.com/es/forming-fabric/
+
+- También conocido como: Malla formadora, Vestiduras para máquinas de papel (PMC), Tela formadora de poliéster, Malla de formación SSB, Forming fabric
+
+- Resumen: Telas de formación (también llamadas mallas formadoras) para máquinas de papel y formadoras de no tejidos. Construcciones de 1 capa, 1,5 capas, 2 capas y 3 capas SSB con monofilamento antihidrólisis.
+
+- Especificaciones de suministro: Construcciones: 1 capa, 1,5 capas, 2 capas y 3 capas (SSB) | Hilo: monofilamento de poliéster (PET) con opción antihidrólisis | Unión: pasador (pin seam), grapa Clipper o sin fin (endless) | Bordes: termosellados o reforzados | Anchos y largos: fabricados a medida hasta 6.000 mm | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Máquinas Fourdrinier (mesa plana), Formadores híbridos y gap formers, Líneas de no tejidos spunlace y airlaid, Transportadores y líneas de lámina de grafito
+
+**Telas de formación Aurora — datos de ensayo en fábrica (ancho máx. 6000 / 4200 mm)**
+
+| Modelo | Urdimbre (mm) | Trama (mm) | Densidad Urd./Trama (/cm) | Ligamento | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) | Tracción (N/cm) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 611 | PET 0.8 × 0.42 rojo | PET 0.8 blanco | 11 / 5.5 | Sarga 2/2 | 799 | 1.25 | 896 | 1102 |
+| 624 | PET 0.5 blanco | PET 0.5 blanco | 24 / 12 | Doble capa | 781 | 2.26 | 1212 | 1029 |
+| 656 | PET 0.35 blanco | PET 0.55 blanco | 33 / 8.4 | Satén 4/1 | 211–219 | 0.92 | 890 | 1502 |
+| 656A | PET 0.35 blanco | PET 0.55 blanco | 40 / 11 | Satén 4/1 | 76–86 | 0.92 | 890 | 1151 |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Qué es una tela de formación y por qué también se llama malla formadora?** Es la banda tejida de monofilamento que recibe la suspensión de celulosa en la sección húmeda de la máquina de papel, drena el agua y retiene las fibras para formar la hoja. Se sigue llamando malla o tela formadora porque antiguamente se tejía en bronce fosforoso antes de migrar al poliéster técnico.
+- **¿Qué construcción debo elegir: 1 capa, 2 capas o 3 capas SSB?** Las telas de 1 capa ofrecen máximo drenaje para gramajes altos; las de 2 capas y 3 capas SSB (Sheet Support Binder) brindan una cara papel mucho más lisa, mayor soporte de fibra corta y menor marcado en grados de impresión, empaque fino y tisú.
+- **¿Qué significa el conteo de malla en una tela de formación?** Es el número de hilos de urdimbre (MD) y trama (CD) por centímetro: mayor densidad implica aberturas más finas y mejor retención de finos; menor densidad acelera el drenaje inicial.
+- **¿Fabrican telas de formación con resistencia a la hidrólisis?** Sí. Nuestro monofilamento PET estabilizado contra hidrólisis prolonga la vida útil en secciones húmedas con alta temperatura y vapor, habitual en líneas de cartón reciclado y kraft.
+
+### Tela Secadora (Banda Secadora)
+
+- URL Canónica: https://www.aurora-filtech.com/es/dryer-fabric/
+
+- También conocido como: Banda secadora, Banda secadora antiestática, Malla secadora, Tela secadora para máquina de papel, Tela secadora antihidrólisis
+
+- Resumen: Telas secadoras y bandas antiestáticas para formadoras de tableros MDF/OSB, secado de papel, lavado de lana y secadores de alimentos. Construcciones antihidrólisis y uniones espirales PEEK.
+
+- Especificaciones de suministro: Construcciones: antiestática, antihidrólisis y resistente al calor | Unión: bucle de urdimbre reforzado, espiral PEEK, pasador o sin fin | Anchos fabricados a medida hasta 6.000 mm | Opciones aptas para contacto alimentario disponibles | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Líneas formadoras de tableros (MDF / PB / OSB tipo Dieffenbacher y Siempelkamp), Sección de secado en máquinas de papel, Líneas spunlaid de no tejidos, Secadores de banda para vegetales, frutas y biomasa
+
+**Telas secadoras Aurora — datos de ensayo en fábrica (ancho máx. 6000 mm)**
+
+| Modelo | Urdimbre (mm) | Trama (mm) | Densidad Urd./Trama (/cm) | Diseño | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12804TK | PET 0.8/0.65/0.45 antiestático | PET 0.8 | 12.7 / 4.5 | Antiestático | 528 | 2.19 | 1460 |
+| 16804K | PET 0.68/0.64 antiestático | PET 0.8 | 16.6 / 6.9 | Antiestático | 282 | 1.84 | 1420 |
+| 611 | PET 0.8 × 0.42 rojo | PET 0.8 blanco | 11 / 5.5 | Sarga 2/2 | 799 | 1.25 | 896 |
+| 624 | PET 0.5 blanco | PET 0.5 blanco | 24 / 12 | Doble capa | 781 | 2.26 | 1212 |
+| 625A | PET 0.38 × 0.58 rojo | PET 0.5 rojo | 20 / 11.7 | Satén | 427 | 1.73 | 1050 |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Por qué elegir una tela o banda secadora antiestática?** La fricción a alta velocidad y el polvo seco de resina o fibra generan fuertes cargas electrostáticas que adhieren polvo a la banda, provocan enrollamientos y dan descargas al personal. Los hilos conductivos drenan la estática de forma permanente.
+- **¿Qué es la permeabilidad al aire (CFM) y por qué es crítica?** Los CFM (pies cúbicos por minuto por pie cuadrado a presión estándar) miden la facilidad con que el aire caliente cruza la tela. Si es demasiado abierta pierde soporte; si es muy cerrada frena el secado. Seleccionamos los CFM por zona térmica y producto.
+- **¿Qué opciones de unión ofrecen para telas secadoras?** Unión de bucles de urdimbre reforzados y anillos espirales en PEEK como estándar — ya que el empalme suele ser el punto crítico en cualquier secador — además de unión por pasador y tejido sin fin.
+- **¿Pueden usarse en secadores de alimentos?** Sí. Suministramos bandas secadoras antiestáticas y mallas cuadradas fabricadas con monofilamentos aptos para contacto con alimentos.
+
+### Tela para Filtro de Vacío (Banda de Vacío)
+
+- URL Canónica: https://www.aurora-filtech.com/es/vacuum-fabric/
+
+- También conocido como: Banda para filtro de vacío, Tela para filtro horizontal de banda, Paño para filtro de discos al vacío, Tela deshidratación de yeso FGD, Banda filtrante minera
+
+- Resumen: Telas y bandas filtrantes para filtros horizontales de banda al vacío, filtros de discos y tambor en plantas FGD de termoeléctricas, ácido fosfórico y minería. Sin fin o con grapa, a medida.
+
+- Especificaciones de suministro: Materiales: poliéster (PET), polipropileno (PP) y opciones en PVDF | Dimensionado a medida para cada banda o sector de disco | Unión: grapa metálica Clipper (con o sin solapa), pasador o sin fin | Bordes: termosellados, soldados o reforzados | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Filtros horizontales de banda al vacío (tipo ANDRITZ, FLSmidth, Delkor, Pannevis, WesTech), Filtros rotativos de discos al vacío, Filtros rotativos de tambor
+
+**Telas para filtro de vacío Aurora — datos de fábrica (ancho máx. PET 6000 mm; serie PP MD 3500 mm)**
+
+| Modelo | Hilo | Densidad Urd./Trama (/cm) | Ligamento | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) | Tracción (N/cm) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 610D | PET 0.33 / 0.5 azul | 40 / 11.5 | Satén 5/1 | 205–218 | 1.16 | 870 | 1604 |
+| 620 | PET 0.2+0.35 / 0.23+0.32 | 52+13 / 27 | 3/1 + 2/2 | 306–640 | 1.43 | 796 | 1231 |
+| 620A | PET 0.2+0.35 / 0.4+600D | 52+13 / 27 | 3/1 + 2/2 | 50–54 | 1.27 | 776 | 1099 |
+| 623A | PET 0.48 naranja / 0.5 blanco | 27.5 / 18.5 | Satén 6/2 | 100–150 | 1.83 | 1448 | 1543 |
+| 3356 | PET 0.35 / 0.5 azul | 27 / 12 | Satén 5/1 | 292 | 1.1 | 816 | 1159 |
+| 008MD | PP — retención 8 µm | 192 / 54 | Doble capa | 13–20 | 0.85 | 560 | 5500 |
+| 030MD | PP — retención 30 µm | 192 / 54 | Doble capa | 38–43 | 0.9 | 560 | 5500 |
+| 120D | PP — retención 120 µm | 140 / 57 | Plano 1/1 | 333–366 | 1.18 | 510 | 5000 |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Modelo 617 o 623 para deshidratación de yeso FGD?** El 617 es el estándar económico con trama multifilamento de baja permeabilidad (33–41 CFM) para yeso y cenizas volantes. El 623 es la versión mejorada: cara superior 100% monofilamento con el multifilamento oculto al reverso, logrando mejor desprendimiento de torta y mucha mayor resistencia al raspador; solo requiere verificar la holgura del filtro por su mayor espesor.
+- **¿Fabrican sectores o fundas para filtros de discos al vacío?** Sí — cortamos por láser y confeccionamos sectores abanico para filtros de discos y paños para filtros de tambor en las medidas exactas de cada marca.
+- **¿Las bandas para filtros al vacío pueden fabricarse sin fin?** Sí. Suministramos tanto bandas tejidas sin fin (endless) como bandas con grapa de acero inoxidable Clipper o pasador para montaje rápido en máquina.
+- **¿Cómo elegir la tela adecuada según el tipo de torta?** Las pulpas finas requieren tejidos cerrados o calandrados para un filtrado limpio; los concentrados gruesos aprovechan monofilamentos abiertos para maximizar el caudal y reducir la humedad residual.
+
+### Tela para Filtro Prensa (Lona y Paño Filtrante)
+
+- URL Canónica: https://www.aurora-filtech.com/es/press-fabric/
+
+- También conocido como: Lona para filtro prensa, Paño para filtro prensa, Tela filtrante para placas de membrana, Tela para prensa vertical Larox, Lona filtrante industrial
+
+- Resumen: Telas, lonas y paños para filtros prensa de cámaras, filtros de placas de membrana, torres verticales y filtros de tambor o discos — minería, litio, aceites y deshidratación de lodos.
+
+- Especificaciones de suministro: Materiales: PP (polipropileno), PET, PA (poliamida/nylon), algodón y PVDF | Ligamentos: plano, sarga y satén en monofilamento, multifilamento y fibra cortada | Grado de retención: desde 1 hasta 200 micras (µm) | Corte láser y confección a medida de su placa (cuello barril, ojales, refuerzos) | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Filtros prensa de placas y cámaras (Tefsa, Diemme, Metso, Andritz, Jingjin), Filtros prensa de membrana de alta presión, Prensas verticales de torre tipo Larox / Outotec (hasta 16 bar), Filtros de tambor, discos y hojas a presión
+
+**Telas y lonas Aurora PF — datos de ensayo en fábrica (permeabilidad a 125 Pa)**
+
+| Modelo | Familia de hilo | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) | Tracción (N/cm) |
+| --- | --- | --- | --- | --- | --- |
+| Z223-PP | Monofilamento PP | 30 | 0.74 | 431 | 775 |
+| Z3232-PP | Monofilamento PP (abierto) | 346 | 0.80 | 380 | 829 |
+| Z1616-PP | Monofilamento PP (cerrado) | 6 | 0.44 | 289 | 908 |
+| Z53-PP | Monofilamento PP (fino) | 25 | 0.39 | 288 | 592 |
+| Z1820-PA | Monofilamento Poliamida PA | 68 | 0.87 | 500 | 980 |
+| Z2230-PET | Monofilamento PET (abierto) | 370 | 0.60 | 383 | 780 |
+| Z600-PP | Multifilamento PP | 42 | 0.65 | 328 | 850 |
+| Z21213-PP | Multifilamento PP (denso) | 3 | 0.94 | 613 | 1200 |
+| Z1584-PP | Mono + multifilamento PP | 15 | 0.70 | 405 | 746 |
+| Z40150-99 | Mono + multifilamento (pesado) | 2 | 1.38 | 819 | 2000 |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Cómo elegir la tela o lona adecuada para mi filtro prensa?** Partimos del tipo de prensa, granulometría, pH y temperatura: el monofilamento ofrece el mejor desprendimiento de torta y menor embotamiento; el multifilamento retiene finos extremos; los tejidos mixtos equilibran ambos.
+- **¿Cuál es la diferencia entre paño de monofilamento y multifilamento?** El monofilamento emplea hilos individuales lisos que evitan la incrustación de partículas; el multifilamento usa cabos torcidos que logran mayor claridad de filtrado pero requieren mayor atención en la descarga.
+- **¿Fabrican paños para filtros prensa de membrana y torres verticales tipo Larox?** Sí — producimos tanto lonas selladas con cuellos de alimentación para placas de membrana como bandas caminantes continuas (hasta ~55 m) para prensas verticales automáticas de 16 bar.
+- **¿Pueden suministrar lonas dobles con cuello central sin costuras?** Sí, confeccionamos paños dobles unidos por cuello barril con anillos de caucho o bridas a la medida exacta del puerto de alimentación.
+
+### Banda para Filtro Prensa (Banda Deshidratadora)
+
+- URL Canónica: https://www.aurora-filtech.com/es/press-belt/
+
+- También conocido como: Banda deshidratadora, Banda para filtro prensa de banda, Tela deshidratadora de lodos, Banda exprimidora de jugos
+
+- Resumen: Bandas filtrantes deshidratadoras para filtros prensa de banda en tratamiento de lodos, lavado de arena y áridos, exprimido de jugos de fruta y extracción de aceite de palma.
+
+- Especificaciones de suministro: Material: monofilamento de poliéster (PET) y poliamida de alta alcalinidad (PA66) | Unión: doble bucle entrelazado, grapa Clipper AISI 316 o tejido sin fin | Amplio rango de permeabilidad (340–633 CFM) según etapa de prensado | Bordes: termosellados y encapsulados contra deshilachado | Anchos y largos: personalizados a su equipo | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Filtros prensa de banda de 2 y 3 bandas (Andritz, Bellmer, Flottweg, Alfa Laval, TEFSA), Reemplazo para zonas de gravedad, cuña y alta presión
+
+**Bandas tejidas para filtro prensa Aurora PB — datos de fábrica (ancho máx. 6000 mm)**
+
+| Modelo | Urdimbre (mm) | Trama (mm) | Densidad Urd./Trama (/cm) | Ligamento | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) | Tracción (N/cm) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 601 | PET 0.68 blanco | PET 0.9 blanco | 16 / 5 | Sarga 2/1 | 433 | 2.02 | 1476 | 1366 |
+| 603 | PET 0.5 blanco | PET 0.8 blanco | 24 / 7.3 | Satén 6/2 | 478 | 1.85 | 1310 | 1282 |
+| 604 | PET 0.5 blanco | PET 0.7 blanco | 24 / 9 | Satén 6/2 | 341 | 1.80 | 1280 | 1306 |
+| 608 | PET 0.65 blanco | PET 1.0 rojo | 18 / 5.5 | Satén 3/2 | 510 | 2.23 | 1588 | 1786 |
+| 613 | PET 0.7 blanco | PET 0.9 blanco | 16 / 4.5 | Sarga 2/2 | 633 | 2.20 | 1405 | 1604 |
+| 626 | PET 0.5 blanco | PET 1.0 rojo | 24 / 6.7 | Satén 6/2 | 457 | 2.15 | 1657 | 1370 |
+| 701 | PA 0.5 | PA 0.95 | 25 / 6.5 | Satén 3/2 | 360 | 2.05 | 1428 | 1356 |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Qué es una banda deshidratadora para filtro prensa?** Es la banda filtrante continua que drena agua por gravedad y luego comprime el lodo o pulpa entre rodillos de presión creciente en un filtro prensa de banda.
+- **¿Qué permeabilidad necesito en cada zona del filtro?** Las bandas más abiertas (500–630 CFM) aceleran el drenaje libre en la mesa de gravedad, mientras que ligamentos más cerrados (340–450 CFM) retienen los finos bajo alta presión de exprimido.
+- **¿Ofrecen costuras reforzadas resistentes a la corrosión?** Sí — disponemos de grapas Clipper en acero inoxidable AISI 316 recubiertas con resina protectora, además de doble bucle tejido y bandas sin fin.
+- **¿Conviene elegir banda tejida o banda espiral con relleno?** Las bandas espirales con hilos de relleno soportan cargas mecánicas pesadas y facilitan la reparación en sitio; las bandas tejidas brindan una superficie más lisa y mejor captura de sólidos finos.
+
+### Manga Filtrante (Colector de Polvo)
+
+- URL Canónica: https://www.aurora-filtech.com/es/products/filter-bag/
+
+- También conocido como: Manga para colector de polvo, Manga para filtro de mangas, Manga despolvorización industrial, Bolsa colectora de polvo baghouse
+
+- Resumen: Mangas filtrantes confeccionadas a medida para filtros de mangas y colectores de polvo en centrales eléctricas, plantas de cemento, asfalto, minería y fundición.
+
+- Especificaciones de suministro: Materiales: PET, acrílico, PPS, Nomex, P84, fibra de vidrio y 100% PTFE | Gramajes: 350–800 g/m² | Acabados: chamuscado, calandrado, hidro-oleofóbico, antiestático y membrana PTFE | Cabezales: fleje elástico (snap-band), brida, aro metálico o cordón; triple costura | Dimensiones: a la medida exacta de su placa tubular y canastilla | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Colectores de polvo pulse-jet (limpieza por pulso de aire), Filtros de mangas de aire inverso y sacudido mecánico, Hornos y molinos de cemento, calderas de biomasa y carbón
+
+**Serie Aurora BG — medios filtrantes estándar (diseños especiales según condición de gases)**
+
+| Medio filtrante | Gramaje (g/m²) | Temp. continua (°C) | Resistencia química | Aplicación típica |
+| --- | --- | --- | --- | --- |
+| PET (poliéster) | 450–550 | 130 | Polvo seco general | Cemento, acero, madera, silos |
+| PPS (Ryton) | 500–600 | 160 | Azufre, ácidos y humedad | Calderas de carbón y FGD |
+| Nomex (meta-aramida) | 500–600 | 180–200 | Calor seco elevado | Plantas de asfalto, hornos de cemento |
+| Membrana PTFE sobre PPS/PET | 550–650 | 160 / 130 | Filtración superficial fina | Límites estrictos PM < 10 mg/Nm³ |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Qué material de manga filtrante conviene para calderas de carbón o gases con azufre?** El fieltro punzonado de PPS es el estándar por su resistencia a la hidrólisis ácida y gases sulfurados hasta 160 °C continuos; con membrana de PTFE alcanza emisiones ultrabajas.
+- **¿Cómo seleccionar la manga adecuada para mi colector de polvo?** Primero defina temperatura continua y picos, humedad y punto de rocío ácido; luego el límite de emisión requerido: PET para polvo seco hasta 130 °C, Nomex para calor seco en asfalto/cemento hasta 200 °C, y membrana ePTFE para partículas PM2.5.
+- **¿Fabrican mangas a medida con fleje snap-band?** Sí — confeccionamos cualquier diámetro y largo según el espesor y perforación de su placa tubular, con fleje de acero inoxidable o carbono de ajuste hermético.
+- **¿Disponen de mangas filtrantes antiestáticas para polvos explosivos (ATEX)?** Sí — integramos hilos conductivos o malla base de carbono para disipar cargas electrostáticas en polvo de madera, harina, aluminio, carbón y azúcar.
+
+### Cartucho Filtrante Industrial
+
+- URL Canónica: https://www.aurora-filtech.com/es/products/filter-cartridge/
+
+- También conocido como: Filtro de cartucho, Cartucho para colector de polvo, Cartucho plisado de aire, Cartucho filtrante de agua y aceite
+
+- Resumen: Cartuchos filtrantes plisados para colectores de polvo, admisión de turbinas, agua de proceso y purificación de aceites industriales. Tapas y juntas compatibles con carcasas estándar y a medida.
+
+- Especificaciones de suministro: Medios: celulosa, PET spunbond, membrana PTFE, PPS y Nomex | Series especiales: antiestática aluminizada, ignífuga e hidro-oleofóbica | Rango de filtración: 0,5 a 100 micras | Tapas: acero galvanizado, acero inoxidable o poliuretano; juntas de neopreno/silicona | Dimensiones: compatibles con marcas OEM o según plano | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Colectores de cartuchos pulse-jet (cilíndricos, cónicos y ovalados), Tomas de aire de turbinas de gas y compresores, Carcasas de filtración de líquidos y aceite hidráulico
+
+**Serie Aurora CT — medios típicos de fábrica (diseños a medida por aplicación)**
+
+| Medio filtrante | Micraje (µm) | Temp. máx. (°C) | Acabado | Servicio típico |
+| --- | --- | --- | --- | --- |
+| Celulosa / poliéster plisado | 1–100 | 80 / 130 | Estándar o ignífugo | Polvo seco general, turbinas |
+| Poliéster + membrana PTFE | 0.5–5 superficial | 130 | Hidro-oleofóbico | Humos de soldadura, PM2.5 |
+| PPS / Nomex plisado | 1–50 | 160 / 190 | Alta temperatura | Gases calientes de proceso |
+| Medios para agua y aceite | 0.5–50 | según medio | Opciones grado proceso | Circuitos hidráulicos y agua |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Qué cartucho recomiendan para humos de soldadura y corte láser?** Los cartuchos de PET spunbond ignífugo o con membrana de PTFE ofrecen limpieza por pulso muy superior y evitan riesgos por chispas incandescentes.
+- **¿Son compatibles con colectores de marcas internacionales?** Sí — fabricamos cartuchos cilíndricos, ovalados y de brida/bayoneta compatibles con los alojamientos estándar del mercado o según su muestra.
+- **¿Tienen cartuchos antiestáticos para pintura electrostática y polvos combustibles?** Sí — nuestra serie con recubrimiento conductivo de aluminio disipa de forma segura la electricidad estática.
+- **¿Cuándo elegir cartucho filtrante frente a manga filtrante?** El cartucho plisado concentra mucha mayor área filtrante en un equipo compacto para polvo fino y seco; la manga soporta mayores cargas de polvo fibroso o húmedo y temperaturas extremas.
+
+### Banda Espiral (Tela Espiral)
+
+- URL Canónica: https://www.aurora-filtech.com/es/spiral-belt/
+
+- También conocido como: Tela espiral, Malla espiral secadora, Banda espiral para filtro prensa, Cinta transportadora espiral PET, Spiral link belt
+
+- Resumen: Bandas y telas espirales para secadores industriales y deshidratación en filtros prensa de banda. Espirales de monofilamento PET o PPS unidas por pasadores — con o sin hilos de relleno.
+
+- Especificaciones de suministro: Material: monofilamento de poliéster (PET), PPS (~240 °C) y grado PET+PTFE | Hilos de relleno: 2 a 5 hilos redondos (Ø0,65–0,9 mm) o planos (0,65 × 2,0 mm) | Unión: cierre por pasador espiral idéntico al cuerpo de la banda (sin escalón) | Bordes: termosellados, soldados con pegamento epóxico/poliuretano o reforzados | Anchos: fabricados a medida hasta 6.000 mm | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Filtros prensa de banda, Secadores multicapa de tableros y túneles de secado, Líneas continuas de lavado, enfriado y curado
+
+**Bandas secadoras espirales Aurora SP-D — datos de fábrica (abiertas, sin hilos de relleno)**
+
+| Modelo | Hilo espiral/pasador (mm) | Hilos de relleno | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) | Tracción (N/cm) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6890 | PET 0.68 / 0.90 | Sin relleno — abierta | 959–1016 | 2.4 | 1301 | 890 |
+| 9010 | PET 0.90 / 1.05 | Sin relleno — abierta | 875–991 | 3.12 | 1627 | 1300 |
+
+**Bandas espirales para filtro prensa Aurora SP-P — datos de fábrica (con hilos de relleno)**
+
+| Modelo | Hilo espiral/pasador (mm) | Hilos de relleno | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) | Tracción (N/cm) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6890T2 | PET 0.68 / 0.90 | ×0.8 × 2 redondos | 741–783 | 2.4 | 1521 | 890 |
+| 6890T3 | PET 0.68 / 0.90 | ×0.7 × 3 redondos | 633–666 | 2.4 | 1632 | 890 |
+| 9010T3 | PET 0.90 / 1.05 | ×0.9 × 3 redondos | 675–716 | 3.12 | 2017 | 1300 |
+| 9010T4 | PET 0.90 / 1.05 | ×0.9 × 4 redondos | 413–441 | 3.12 | 2147 | 1300 |
+| 9010T5 | PET 0.90 / 1.05 | ×0.8 × 5 redondos | 325–358 | 3.12 | 2277 | 1300 |
+| 9010TF1 | PET 0.90 / 1.05 | 0.65 × 2.0 plano | 741–783 | 3.12 | 1905 | 1300 |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Cuál es la diferencia entre una banda espiral y una tela secadora tejida?** La banda espiral se ensambla con espirales unidas por pasadores: no tiene costura sobresaliente, logra mayor área abierta, resiste desviaciones y se repara fácilmente en máquina. La tela tejida brinda una superficie más fina para altas velocidades de papel.
+- **¿Con o sin hilos de relleno: cuál debo elegir?** Elija sin hilos de relleno (SP-D) para secado y transporte con máximo flujo de aire (hasta 1016 CFM); elija con 2 a 5 hilos de relleno (SP-P) cuando necesite retener sólidos en filtros prensa de banda.
+- **¿Se pueden usar bandas espirales en filtros prensa de lodos?** Sí — con hilos de relleno son una de las bandas más duraderas para deshidratación de lodos municipales, lavado de arena, exprimido de fruta y aceite de palma.
+- **¿Ofrecen bandas espirales de PPS para altas temperaturas?** Sí — fabricamos bandas 100% PPS (espirales, pasadores y rellenos en sulfuro de polifenileno) para trabajo continuo alrededor de 240 °C y ambientes químicamente agresivos.
+
+### Malla Cuadrada de Poliéster (Tejido Plano)
+
+- URL Canónica: https://www.aurora-filtech.com/es/products/square-mesh/
+
+- También conocido como: Malla plana de poliéster, Malla de tamizado PET, Banda de malla cuadrada, Tela para cernidores y tamices, Malla monofilamento 1/1
+
+- Resumen: Malla cuadrada de monofilamento de poliéster (tejido plano 1/1, de 40 a 200 mesh y aberturas de 0,4 a 2,1 mm) — bandas permeables para secado de biomasa y alimentos, y paños de tamizado para harina de madera y WPC.
+
+- Especificaciones de suministro: Ligamento: plano 1/1 en monofilamento 100% PET termofijado | Aberturas estándar: 400–2100 µm (modelos en tabla); mallas finas de 40–200 mesh bajo pedido | Permeabilidad al aire: 650–1750 CFM en serie estándar | Formatos: bandas con unión o sin fin hasta 6 m de ancho, o paneles cortados por láser para bastidor | Bordes: termosellados, soldados o reforzados con cinta | Servicio OEM/ODM: disponible
+
+- Equipos y plataformas compatibles: Secadores de banda de astillas, biomasa y pellets (alternativa directa a bandas OEM tipo Swiss Combi / Büttner), Tamices circulares vibratorios tipo SWECO (re-entelado), Cernidores rotativos y oscilantes
+
+**Bandas de malla cuadrada Aurora SM — datos de ensayo en fábrica (ancho máx. 6000 mm)**
+
+| Modelo | Abertura (µm) | Hilo (mm) | Densidad Urd./Trama (/cm) | Perm. aire (CFM) | Espesor (mm) | Peso (g/m²) | Tracción (N/cm) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 622 | 400 × 400 | PET 0.5 blanco | 9 / 9 | 650 | 0.9 | 677 | 1050 |
+| 600×650 | 600 × 650 | PET 0.65 blanco | 3 / 3.2 | 730 | 1.2 | 732 | 1028 |
+| 800×600 | 800 × 600 | PET 0.65 blanco | 4.6 / 5.4 | 870 | 1.3 | 685 | 1029 |
+| 800×800 | 800 × 800 | PET 0.8 blanco | 5.6 / 6.1 | 767 | 1.4 | 872 | 860 |
+| 800×1200 | 800 × 1200 | PET 0.8 blanco | 4.6 / 6.0 | 752 | 1.38 | 849 | 910 |
+| 1100×1100 | 1100 × 1100 | PET 0.8 blanco | 7 / 6.6 | 1192 | 1.47 | 809 | 812 |
+| 1300×1600 | 1300 × 1600 | PET 0.8 blanco | 4.6 / 4.0 | 1477 | 1.68 | 656 | 1042 |
+| 2000×2000 | 2000 × 2000 | PET 1.0 blanco | 7 / 7.5 | 1750 | 1.9 | 769 | 930 |
+| 621 | 2100 × 2100 | PET 0.9 / 1.0 blanco | 3 / 3 | 1726 | 1.65 | 695 | 580 |
+
+**Preguntas Técnicas Frecuentes:**
+- **¿Cuál es la diferencia entre malla, tamiz y banda de malla?** «Malla» define el tejido de aberturas cuadradas calibradas; «paño de tamiz» se refiere al corte tensado sobre un bastidor vibratorio; y «banda de malla» es la cinta continua con empalme que transporta producto dentro de un secador.
+- **¿Qué número de mesh necesito para tamizar harina de madera en WPC?** La harina de madera para compuestos WPC suele clasificarse entre 40 y 140 mesh (siendo 60 y 80 mesh los cortes más habituales). Indíquenos su punto de corte en micras o mesh y tejemos el grado exacto.
+- **¿Puede la malla de poliéster sustituir a la malla de acero inoxidable?** En tamizado seco y de baja abrasión (harina de madera, harinas alimentarias, polvos químicos) el PET dura largos periodos a una fracción del costo, tensa más fácil y no contamina con alambres rotos.
+- **¿Suministran tanto bandas completas como paneles cortados para tamices?** Ambos — fabricamos bandas de hasta 6 m de ancho y más de 100 m de largo, así como discos y paneles cortados por láser listos para tensar en tamices circulares o rectangulares.
+
+
+## Guía de Selección por Industria
+
+- **Tableros Derivados de la Madera** (https://www.aurora-filtech.com/es/industries/wood-based-panels/): Telas de formación, bandas secadoras antiestáticas, bandas espirales y mallas cuadradas para líneas MDF, OSB y aglomerado tipo Dieffenbacher y Siempelkamp. Plataformas: Bandas dimensionadas para plataformas Dieffenbacher, Siempelkamp / Büttner, secadores de baja temperatura tipo Swiss Combi y líneas completas de fabricación asiática.
+
+- **Papel y Celulosa** (https://www.aurora-filtech.com/es/industries/paper-and-pulp/): Vestiduras PMC para fábricas de papel y celulosa: telas de formación SSB, telas secadoras y bandas espirales para embalaje, impresión, tisú y no tejidos. Plataformas: Vestiduras fabricadas a medida para máquinas Fourdrinier, formadores híbridos y gap formers, así como líneas wetlaid y spunlace.
+
+- **Minería y Minerales** (https://www.aurora-filtech.com/es/industries/mining/): Telas para filtros de banda al vacío, paños para filtro prensa y bandas deshidratadoras en procesamiento de cobre, hierro, oro, litio y relaves mineros. Plataformas: Dimensionadas para equipos ANDRITZ, Dorr-Oliver, FLSmidth, Metso Outotec (Larox), Delkor, Pannevis, WesTech, Diemme y Tefsa.
+
+- **Generación Eléctrica y FGD** (https://www.aurora-filtech.com/es/industries/power-generation-fgd/): Bandas de vacío para deshidratación de yeso FGD, bandas para lodos y mangas filtrantes PPS/PTFE para calderas de carbón y biomasa en termoeléctricas. Plataformas: Bandas y mangas fabricadas según especificaciones de los principales sistemas FGD y colectores de polvo industriales.
+
+- **Alimentación y Farmacéutica** (https://www.aurora-filtech.com/es/industries/food-and-pharma/): Bandas secadoras grado alimentario, mallas cuadradas de drenaje, bandas PTFE para secadores al vacío y bandas espirales para jugos y aceite de palma. Plataformas: Materias primas aptas para contacto alimentario disponibles bajo solicitud con documentación técnica.
+
+- **No Tejidos (Nonwovens)** (https://www.aurora-filtech.com/es/industries/nonwovens/): Telas formadoras y bandas transportadoras para producción de no tejidos — drylaid, airlaid, spunlaid (spunbond/meltblown) y wetlaid en PET, PPS e inox. Plataformas: Fabricadas a medida para líneas Reifenhauser, Andritz Perfojet, Trützschler, Dilo y plataformas asiáticas.
+
+
+## Glosario Técnico de Filtración y PMC
+
+- **Área abierta (%)**: Porcentaje de la superficie total de una malla ocupada por aberturas libres; a mayor área abierta, mayor caudal de drenaje o paso de aire.
+
+- **Banda deshidratadora**: Banda filtrante continua que exprime lodos o pulpas entre rodillos sobre un filtro prensa de banda.
+
+- **Banda espiral filtrante (SP-P)**: Banda de espirales con 2 a 5 hilos de relleno para retener sólidos en filtros prensa de banda.
+
+- **Banda espiral secadora (SP-D)**: Banda de espirales sin hilos de relleno, con estructura abierta (hasta ~1016 CFM) para secado y transporte.
+
+- **Banda sin fin (Endless)**: Banda o vestidura tejida de forma tubular continua sin costura transversal, eliminando cualquier marca o salto sobre rodillos.
+
+- **CFM (Pies cúbicos por minuto)**: Unidad estándar de permeabilidad al aire medida a una presión diferencial de 125 Pa (0,5 pulg. de columna de agua).
+
+- **Colmatación (Cegamiento / Embotamiento)**: Obstrucción progresiva de los poros de una tela filtrante por partículas finas o resinas que reduce el caudal de filtrado.
+
+- **Conteo de malla (Mesh count)**: Número de hilos o aberturas por centímetro (o por pulgada lineal) en una malla tejida; mayor número implica abertura más fina.
+
+- **Desprendimiento de torta**: Facilidad con la que la torta sólida compactada se separa limpiamente de la tela al abrir el filtro prensa o pasar por el raspador.
+
+- **FGD (Desulfuración de gases)**: Proceso húmedo con caliza en centrales termoeléctricas cuyo subproducto de yeso se deshidrata en filtros de banda al vacío.
+
+- **Filtro de discos al vacío**: Equipo rotativo de vacío formado por discos segmentados revestidos con sectores individuales de tela filtrante.
+
+- **Filtro de mangas (Colector de polvo)**: Equipo industrial de depuración de gases donde las partículas sólidas quedan retenidas sobre mangas filtrantes textiles.
+
+- **Filtro horizontal de banda al vacío (HVBF)**: Equipo continuo de separación sólido-líquido y lavado de torta muy utilizado en minería, ácido fosfórico y yeso FGD.
+
+- **Filtro prensa de banda**: Equipo continuo que drena lodos por gravedad y luego los comprime entre dos bandas filtrantes tensadas.
+
+- **Fourdrinier (Mesa plana)**: Configuración clásica de formación en máquinas de papel donde la pasta drena sobre una tela de formación horizontal.
+
+- **Hilo antihidrólisis**: Monofilamento de poliéster estabilizado químicamente contra la degradación por vapor y agua caliente en secciones húmedas y secadores.
+
+- **Hilo antiestático**: Filamento conductivo (con núcleo o recubrimiento de carbono o cobre) tejido en la banda para disipar electricidad estática.
+
+- **Hilos de relleno (Filler yarns)**: Monofilamentos redondos o planos insertados dentro de los bucles de una banda espiral para ajustar a la baja su permeabilidad.
+
+- **Lona / Paño para filtro prensa**: Denominación habitual en México (lona) y Chile/Perú (paño) para la tela de filtro prensa cortada y confeccionada a medida de placa.
+
+- **Malla cuadrada (Tejido plano 1/1)**: Malla de monofilamento tejida uno sobre uno con aberturas cuadradas exactas para secado y tamizado.
+
+- **Malla de tamizado**: Tejido calibrado tensado sobre bastidores vibratorios, rotativos o circulares para clasificar polvos y harinas por tamaño.
+
+- **Monofilamento**: Hilo extruido de un solo filamento liso y continuo; ofrece excelente desprendimiento de torta y mínima tendencia a la colmatación.
+
+- **Multifilamento**: Hilo formado por múltiples filamentos finos torsionados; proporciona altísima retención de partículas submicrónicas.
+
+- **Permeabilidad al aire (CFM)**: Volumen de aire que atraviesa la tela bajo presión diferencial estándar; parámetro maestro para especificar telas secadoras y filtrantes.
+
+- **Placa tubular (Espejo porta-mangas)**: Chapa perforada del colector de polvo donde encajan herméticamente los cabezales de las mangas filtrantes.
+
+- **PPS (Sulfuro de polifenileno)**: Polímero técnico de alta resistencia térmica (~190 °C en fieltro, ~240 °C en monofilamento espiral) e inercia frente a ácidos y azufre.
+
+- **PTFE (Politetrafluoroetileno)**: Polímero fluorado antiadherente capaz de operar hasta 260 °C; empleado en recubrimientos antiadherentes y membranas microporosas.
+
+- **Relaves / Jales mineros**: Residuos minerales finos tras la flotación o lixiviación que se deshidratan en filtros prensa o banda para recuperar agua y apilar en seco.
+
+- **SSB (Tricapa Sheet Support Binder)**: Construcción avanzada de tela de formación de tres capas con cara papel fina y cara máquina resistente al desgaste.
+
+- **Tela de formación (Malla formadora)**: Vestidura de sección húmeda que forma y drena la hoja en máquinas de papel y no tejidos (ver Serie FF).
+
+- **Tela secadora**: Vestidura o banda permeable que conduce la hoja de papel, tablero MDF o alimento a través de cámaras de secado.
+
+- **Unión Clipper (Grapa metálica)**: Empalme mecánico de ganchos de acero inoxidable prensados en los extremos de la banda para instalación rápida en máquina.
+
+- **Unión por pasador (Pin seam)**: Costura formada por bucles tejidos en ambos extremos de la tela que se cierran insertando un cable o pasador guía.
+
+- **Vestiduras para máquinas de papel (PMC)**: Conjunto de textiles de ingeniería — formación, prensado y secado — que equipan una máquina papelera.

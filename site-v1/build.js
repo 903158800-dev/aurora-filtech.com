@@ -37,7 +37,7 @@ const orgNode = {
     { "@type": "PostalAddress", streetAddress: "8 Standard Road", addressLocality: "London", postalCode: "NW10 6EU", addressCountry: "GB" },
     { "@type": "PostalAddress", streetAddress: "Room 1103, Guanhe East Rd, Tianning District", addressLocality: "Changzhou", addressCountry: "CN" }
   ],
-  contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "johnson@aurora-filtech.com", telephone: "+8615206119266", availableLanguage: ["English", "Chinese"] }]
+  contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "johnson@aurora-filtech.com", telephone: "+8615206119266", availableLanguage: ["English", "Spanish", "Chinese"] }]
 };
 
 function productJsonld(p, extra = {}) {

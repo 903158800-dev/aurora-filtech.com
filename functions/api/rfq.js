@@ -133,14 +133,16 @@ export async function onRequestPost({ request, env }) {
   const country = singleLine((request.cf && request.cf.country) || request.headers.get("cf-ipcountry")) || "Unknown";
   const city = singleLine(request.cf && request.cf.city);
   const location = city ? `${city}, ${country}` : country;
+  const isEs = singleLine(data.lang).toLowerCase() === "es";
   const submittedAt = new Date().toISOString();
 
-  const subject = `[RFQ] ${product} — ${company} (${country})`;
+  const subject = `[${isEs ? "RFQ-ES" : "RFQ"}] ${product} — ${company} (${country})`;
 
   const rows = [
     ["Company", company],
     ["Work Email", email],
     ["Contact & Tel/WhatsApp", name],
+    ["Site Language", isEs ? "Español (/es/)" : "English"],
     customerType ? ["Buyer Role", customerType] : null,
     ["Product / Topic", product],
     machine ? ["Machine / Filter Type", machine] : null,
@@ -225,7 +227,10 @@ export async function onRequestPost({ request, env }) {
   }
 
   if (!isAjax) {
-    return new Response(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inquiry Sent | Aurora Filtech</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:24px;line-height:1.6"><h1>✓ Inquiry Received</h1><p>Thank you, <strong>${esc(company)}</strong>. Our engineers will reply to <strong>${esc(email)}</strong> within 24 hours.</p><p><a href="/">← Return to Aurora Filtech</a></p></body></html>`, {
+    const htmlConfirm = isEs
+      ? `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Consulta Enviada | Aurora Filtech</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:24px;line-height:1.6"><h1>✓ Consulta Recibida</h1><p>Gracias, <strong>${esc(company)}</strong>. Nuestros ingenieros responderán a <strong>${esc(email)}</strong> en menos de 24 horas.</p><p><a href="/es/">← Volver a Aurora Filtech</a></p></body></html>`
+      : `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inquiry Sent | Aurora Filtech</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:24px;line-height:1.6"><h1>✓ Inquiry Received</h1><p>Thank you, <strong>${esc(company)}</strong>. Our engineers will reply to <strong>${esc(email)}</strong> within 24 hours.</p><p><a href="/">← Return to Aurora Filtech</a></p></body></html>`;
+    return new Response(htmlConfirm, {
       status: 200,
       headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" }
     });

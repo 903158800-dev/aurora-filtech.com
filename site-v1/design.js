@@ -25,8 +25,8 @@ img{max-width:100%;height:auto;display:block}
 .nav{display:flex;align-items:center;gap:28px;padding:14px 0}
 .nav-logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.35rem;font-weight:700;color:var(--ink);letter-spacing:.02em}
 .nav-logo svg{flex:none}
-.nav-menu{display:flex;gap:6px;margin-left:auto;align-items:center;flex-wrap:wrap}
-.nav-menu>a,.nav-menu .has-sub>a{display:inline-block;padding:8px 14px;border-radius:999px;color:var(--ink-soft);font-size:.92rem;font-weight:600;letter-spacing:.04em}
+.nav-menu{display:flex;gap:5px;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav-menu>a,.nav-menu .has-sub>a{display:inline-block;padding:8px 11px;border-radius:999px;color:var(--ink-soft);font-size:.89rem;font-weight:600;letter-spacing:.03em;white-space:nowrap}
 .nav-menu>a:hover,.nav-menu .has-sub>a:hover{background:var(--bg-soft);color:var(--teal-deep);text-decoration:none}
 .nav-menu .has-sub{position:relative}
 .nav-menu .has-sub>.sub{display:none;position:absolute;top:100%;left:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:10px;min-width:250px;z-index:60}
@@ -34,8 +34,13 @@ img{max-width:100%;height:auto;display:block}
 .nav-menu .has-sub>.sub a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink);font-size:.9rem}
 .nav-menu .has-sub>.sub a:hover{background:var(--bg-soft);text-decoration:none}
 .nav-menu .sub h4{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);padding:8px 12px 4px}
-.nav-cta{background:var(--teal);color:#fff !important}
+.nav-cta{background:var(--teal);color:#fff !important;padding:8px 16px !important}
 .nav-cta:hover{background:var(--teal-deep) !important}
+.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px;font-size:.76rem;font-weight:700;margin:0 4px}
+.lang-switch a,.lang-switch span{padding:4px 9px;border-radius:999px;line-height:1.1;text-decoration:none !important}
+.lang-switch a{color:var(--ink-soft)}
+.lang-switch a:hover{color:var(--teal-deep);background:var(--bg-soft)}
+.lang-switch .active{background:var(--gold-soft);color:var(--ink)}
 .nav-burger{display:none}
 
 /* hero(沿用方案一) */
@@ -219,6 +224,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-soft);borde
   .nav-menu{display:none}
   .nav-menu.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--surface);flex-direction:column;padding:14px 24px;border-bottom:1px solid var(--line);align-items:stretch}
   .nav-menu .has-sub>.sub{display:block;position:static;box-shadow:none;border:none;min-width:0;padding:0 0 0 16px}
+  .lang-switch{align-self:flex-start;margin:6px 0}
   .nav-burger{display:block;margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;color:var(--ink)}
   .ind-strip{grid-template-columns:1fr 1fr 1fr}
   .gloss{grid-template-columns:1fr}
@@ -474,6 +480,13 @@ const navIndustries = Object.values(industries).map(i => `<a href="${i.url}">${i
 
 function layout({ url, title, desc, type = "website", jsonld = "", body, activeNav = "", og = "", preload = "", noindex = false }) {
   const ogImg = og ? (og.startsWith("http") ? og : "https://www.aurora-filtech.com" + og) : "https://www.aurora-filtech.com/qfy-content/uploads/2019/12/711b4e3ef611d676aa22b38c17cf53e4.jpg";
+  let relPath = url.replace("https://www.aurora-filtech.com", "");
+  if (!relPath.startsWith("/")) relPath = "/" + relPath;
+  const esCanonical = `https://www.aurora-filtech.com/es${relPath}`;
+  const hreflangTags = noindex ? "" : `<link rel="alternate" hreflang="en" href="${url}">
+<link rel="alternate" hreflang="es" href="${esCanonical}">
+<link rel="alternate" hreflang="x-default" href="${url}">
+`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -482,13 +495,14 @@ function layout({ url, title, desc, type = "website", jsonld = "", body, activeN
 <title>${title}</title>
 <meta name="description" content="${desc}">
 ${noindex ? `<meta name="robots" content="noindex, follow">\n` : ""}<link rel="canonical" href="${url}">
-<meta property="og:site_name" content="Aurora Filtech">
+${hreflangTags}<meta property="og:site_name" content="Aurora Filtech">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${ogImg}">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${title}">
 <meta name="twitter:description" content="${desc}">
@@ -521,6 +535,10 @@ ${jsonld ? `<script type="application/ld+json">${jsonld}</script>` : ""}
       </div>
       <a href="/about/"${activeNav === "about" ? ' aria-current="page"' : ""}>ABOUT</a>
       <a href="/#rfq"${activeNav === "contact" ? ' aria-current="page"' : ""}>CONTACT</a>
+      <div class="lang-switch" aria-label="Language">
+        <span class="active" aria-current="true">EN</span>
+        <a href="/es${relPath}" hreflang="es" lang="es" data-lang-es="${relPath}">ES</a>
+      </div>
       <a class="nav-cta" href="/#rfq">Get a Quote</a>
     </nav>
   </div>
@@ -562,6 +580,7 @@ ${body}
     <div>
       <h3>Contact</h3>
       <p class="footer-note">Email: <a href="mailto:johnson@aurora-filtech.com" style="display:inline">johnson@aurora-filtech.com</a><br>London: 8 Standard Road, NW10 6EU, UK<br>Changzhou: Room 1103, Guanhe East Rd, Tianning District, China<br>Tel / WhatsApp: <a href="https://wa.me/8615206119266" target="_blank" rel="noopener" style="display:inline">+86 152 0611 9266</a></p>
+      <p class="footer-note" style="margin-top:8px"><a href="/es${relPath}" hreflang="es" lang="es" data-lang-es="${relPath}" style="display:inline;color:#E7D9BC">🌐 Versión en Español →</a></p>
     </div>
   </div>
   <div class="wrap footer-bottom">
