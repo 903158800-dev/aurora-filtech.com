@@ -5,6 +5,7 @@ const { execFileSync } = require('node:child_process');
 const sharp = require('sharp');
 const root = path.resolve(__dirname, '..');
 const site = path.join(root, 'site-v1');
+const siteEs = path.join(root, 'site-v1-es');
 const versioned = path.join(site, 'assets/versioned');
 const output = path.join(root, 'dist/v1');
 function files(dir) {
@@ -13,8 +14,11 @@ function files(dir) {
     .flatMap(e => e.isDirectory() ? files(path.join(dir,e.name)) : [path.join(dir,e.name)]);
 }
 async function main() {
-  // First render establishes the exact set of images used by the pages.
+  // First render establishes the exact set of images used by both EN and ES pages.
   execFileSync(process.execPath,[path.join(site,'build.js')],{cwd:root,stdio:'pipe'});
+  if (fs.existsSync(path.join(siteEs,'build.js'))) {
+    execFileSync(process.execPath,[path.join(siteEs,'build.js'),'--mount-es'],{cwd:root,stdio:'pipe'});
+  }
   const images = new Set();
   for (const file of files(site).filter(f=>f.endsWith('.html'))) {
     for (const match of fs.readFileSync(file,'utf8').matchAll(/<img\b[^>]*(?:\ssrc|\sdata-source)="(\/qfy-content\/[^"?#]+\.(?:jpg|jpeg|png))"/gi)) images.add(match[1]);
@@ -39,12 +43,15 @@ async function main() {
   }
   fs.writeFileSync(path.join(site,'media-manifest.json'),JSON.stringify(manifest,null,2)+'\n');
   execFileSync(process.execPath,[path.join(site,'build.js')],{cwd:root,stdio:'inherit'});
+  if (fs.existsSync(path.join(siteEs,'build.js'))) {
+    execFileSync(process.execPath,[path.join(siteEs,'build.js'),'--mount-es'],{cwd:root,stdio:'inherit'});
+  }
   const activeAssets=new Set();
   for(const file of files(site).filter(f=>f.endsWith('.html'))){
     for(const match of fs.readFileSync(file,'utf8').matchAll(/\/assets\/versioned\/([a-zA-Z0-9.-]+)/g))activeAssets.add(match[1]);
   }
   for(const name of fs.readdirSync(versioned)){
-    if(/^(?:img-|style\.|app\.)/.test(name)&&!activeAssets.has(name))fs.unlinkSync(path.join(versioned,name));
+    if(/^(?:img-|style(?:-es)?\.|app(?:-es)?\.)/.test(name)&&!activeAssets.has(name))fs.unlinkSync(path.join(versioned,name));
   }
   // An allowlist keeps source files, tests and local state out of the upload directory.
   if(path.resolve(output)!==path.join(root,'dist','v1')||!path.resolve(output).startsWith(root+path.sep))throw new Error('Unsafe build output path');

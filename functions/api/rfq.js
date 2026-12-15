@@ -10,7 +10,7 @@ const TURNSTILE_ACTION = 'rfq';
 const MAX_BODY_BYTES = 32768;
 const LIMITS = { company:160, email:254, name:200, customer_type:80, product:160,
   machine:200, size:160, material:200, temperature:80, ph:80, notes:6000,
-  request:6000, page_url:2048, page_topic:200, submission_id:80, _honey:200,
+  request:6000, page_url:2048, page_topic:200, submission_id:80, lang:16, _honey:200,
   'cf-turnstile-response':2048 };
 const HEADERS = {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store',
   'X-Robots-Tag':'noindex','X-Content-Type-Options':'nosniff'};
@@ -173,17 +173,20 @@ return async function handlePost({request,env={}}) {
     if(rejection) return rejection;
   }
   const product=line(data.product)||line(data.page_topic)||'General Inquiry';
+  const isEs=line(data.lang).toLowerCase()==='es';
   // Stable references help trace a submission; SMTP itself has no idempotency guarantee.
   const rows=[['Company',line(data.company)],['Work email',data.email],['Contact / WhatsApp',line(data.name)],
     ['Buyer role',line(data.customer_type)],['Product / topic',product],['Machine',line(data.machine)],
     ['Dimensions',line(data.size)],['Material / slurry',line(data.material)],['Temperature',line(data.temperature)],
-    ['pH / chemistry',line(data.ph)],['Technical notes',data.notes||data.request||''],['Source page',line(data.page_url)],
+    ['pH / chemistry',line(data.ph)],['Technical notes',data.notes||data.request||''],
+    ...(isEs ? [['Language','Español (/es/)']] : []),
+    ['Source page',line(data.page_url)],
     ['Submission reference',line(data.submission_id)]].filter(([,v])=>v);
   const payload={from:{name:'Aurora Filtech RFQ',address:config.from},to:config.to,replyTo:data.email,
     envelope:{from:config.from,to:config.to},
-    subject:`[RFQ] ${product.slice(0,100)} — ${line(data.company).slice(0,100)}`,
+    subject:`[${isEs ? 'RFQ-ES' : 'RFQ'}] ${product.slice(0,100)} — ${line(data.company).slice(0,100)}`,
     text:'Aurora Filtech website inquiry\n\n'+rows.map(([k,v])=>`${k}: ${v}`).join('\n'),
-    html:`<!doctype html><html><body style="font-family:Arial,sans-serif;color:#1C2B33;line-height:1.6"><h1 style="font-size:22px">New website inquiry</h1><table style="border-collapse:collapse">${rows.map(([k,v])=>`<tr><th style="text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #ddd">${esc(k)}</th><td style="padding:10px;border-bottom:1px solid #ddd;white-space:pre-wrap">${esc(v)}</td></tr>`).join('')}</table><p>Use Reply to contact the customer directly.</p></body></html>`};
+    html:`<!doctype html><html><body style="font-family:Arial,sans-serif;color:#1C2B33;line-height:1.6"><h1 style="font-size:22px">${isEs ? 'Nueva consulta web (ES)' : 'New website inquiry'}</h1><table style="border-collapse:collapse">${rows.map(([k,v])=>`<tr><th style="text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #ddd">${esc(k)}</th><td style="padding:10px;border-bottom:1px solid #ddd;white-space:pre-wrap">${esc(v)}</td></tr>`).join('')}</table><p>Use Reply to contact the customer directly.</p></body></html>`};
   const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(payload)));
   const key='rfq-'+Array.from(new Uint8Array(digest),v=>v.toString(16).padStart(2,'0')).join('');
   const reference=key.slice(4,16);
@@ -194,6 +197,9 @@ return async function handlePost({request,env={}}) {
     if(!result?.id)throw Object.assign(new Error('Invalid SMTP result'),{code:'SMTP_RESULT_UNKNOWN',uncertain:true});
     console.info(JSON.stringify({event:'rfq_smtp_accepted',reference}));
     if(!(request.headers.get('accept')||'').includes('application/json')){
+      if (isEs) {
+        return new Response(`<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Consulta enviada | Aurora Filtech</title><body style="font-family:system-ui;max-width:600px;margin:60px auto;padding:24px"><h1>Consulta enviada</h1><p>Su consulta técnica ha sido aceptada para envío. Nuestro equipo responde normalmente en menos de un día hábil.</p><p>Referencia: ${reference}</p><a href="/es/">Volver a Aurora Filtech</a></body></html>`,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex'}});
+      }
       return new Response(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inquiry submitted | Aurora Filtech</title><body style="font-family:system-ui;max-width:600px;margin:60px auto;padding:24px"><h1>Inquiry submitted</h1><p>Your inquiry has been accepted for sending. Our team normally replies within one business day.</p><p>Reference: ${reference}</p><a href="/">Return to Aurora Filtech</a></body></html>`,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex'}});
     }
     return json({ok:true,success:true,status:'accepted',id:result.id,reference,message:'Your inquiry has been accepted for sending.'});

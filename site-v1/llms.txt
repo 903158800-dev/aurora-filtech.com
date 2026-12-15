@@ -35,6 +35,11 @@
 - [Spiral Fabric Guide: Dryer Fabric vs Press Belt](https://www.aurora-filtech.com/blog/spiral-fabric-guide/)
 - [PTFE / Teflon Belt Joint Types Compared](https://www.aurora-filtech.com/blog/ptfe-belt-joint-types/)
 
+## Spanish Edition (Edición en Español)
+- [Aurora Filtech Español](https://www.aurora-filtech.com/es/): Full Spanish industrial filtration & PMC catalog tailored for Spain, Mexico, Chile, Peru, Colombia and Argentina.
+- [Spanish AI Summary (llms.txt)](https://www.aurora-filtech.com/es/llms.txt)
+- [Spanish Full Technical Catalog (llms-full.txt)](https://www.aurora-filtech.com/es/llms-full.txt)
+
 ## Contact & Engineering Support
 - Sales & Engineering Email: johnson@aurora-filtech.com
 - Tel / WhatsApp: +86 152 0611 9266

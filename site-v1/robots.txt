@@ -38,3 +38,5 @@ Disallow: /*?iphorm_swfupload
 Sitemap: https://www.aurora-filtech.com/sitemap-index.xml
 Sitemap: https://www.aurora-filtech.com/sitemap.xml
 Sitemap: https://www.aurora-filtech.com/sitemap-image.xml
+Sitemap: https://www.aurora-filtech.com/es/sitemap.xml
+Sitemap: https://www.aurora-filtech.com/es/sitemap-image.xml

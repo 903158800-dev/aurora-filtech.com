@@ -150,3 +150,13 @@ test('HTML promotion links are rejected without blocking plain URLs or personal 
   assert.equal((await handler({request:request({...valid,notes:'See drawing at https://example.net/drawing.pdf'}),env})).status,200);
   assert.equal(calls,1);
 });
+
+test('Spanish inquiries are tagged with [RFQ-ES] and language metadata without breaking English behavior',async()=>{
+  let payload;
+  const handler=createRfqHandler(async p=>{payload=p;return {id:p.messageId};});
+  const response=await handler({request:request({...valid,lang:'es',product:'Tela para Filtro Prensa'}),env});
+  assert.equal(response.status,200);
+  assert.match(payload.subject,/^\[RFQ-ES\] Tela para Filtro Prensa/);
+  assert.ok(payload.text.includes('Language: Español (/es/)'));
+  assert.ok(payload.html.includes('Nueva consulta web (ES)'));
+});

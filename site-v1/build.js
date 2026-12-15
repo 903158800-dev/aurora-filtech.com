@@ -64,7 +64,7 @@ const orgNode = {
     { "@type": "PostalAddress", streetAddress: "8 Standard Road", addressLocality: "London", postalCode: "NW10 6EU", addressCountry: "GB" },
     { "@type": "PostalAddress", streetAddress: "Room 1103, Guanhe East Rd, Tianning District", addressLocality: "Changzhou", addressCountry: "CN" }
   ],
-  contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "johnson@aurora-filtech.com", telephone: "+8615206119266", availableLanguage: ["English", "Chinese"] }]
+  contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "johnson@aurora-filtech.com", telephone: "+8615206119266", availableLanguage: ["English", "Spanish", "Chinese"] }]
 };
 
 function productJsonld(p, extra = {}) {
@@ -700,6 +700,11 @@ const llmsCore = `# Aurora Filtech Co., Ltd (${BASE})
 - [What Is a Forming Fabric (Forming Wire)?](${BASE}/blog/forming-fabric-guide/)
 - [Spiral Fabric Guide: Dryer Fabric vs Press Belt](${BASE}/blog/spiral-fabric-guide/)
 - [PTFE / Teflon Belt Joint Types Compared](${BASE}/blog/ptfe-belt-joint-types/)
+
+## Spanish Edition (Edición en Español)
+- [Aurora Filtech Español](${BASE}/es/): Full Spanish industrial filtration & PMC catalog tailored for Spain, Mexico, Chile, Peru, Colombia and Argentina.
+- [Spanish AI Summary (llms.txt)](${BASE}/es/llms.txt)
+- [Spanish Full Technical Catalog (llms-full.txt)](${BASE}/es/llms-full.txt)
 
 ## Contact & Engineering Support
 - Sales & Engineering Email: johnson@aurora-filtech.com
