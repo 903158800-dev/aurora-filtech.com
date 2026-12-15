@@ -20,18 +20,37 @@ const assetHash = s => crypto.createHash('sha256').update(s).digest('hex').slice
 const assetUrls = {css:`/assets/versioned/style.${assetHash(styleContent)}.css`,js:`/assets/versioned/app.${assetHash(APP_JS)}.js`};
 const manifestPath = path.join(__dirname, 'media-manifest.json');
 const media = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath,'utf8')) : {};
-function imageSizes(rel) { return rel === 'index.html' ? '(max-width: 640px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), 540px' : '(max-width: 640px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), 1100px'; }
+function imageSizes(rel, tag = "", before = "") {
+  const isHigh = /\bfetchpriority="high"/i.test(tag);
+  if (rel === "index.html") {
+    return isHigh
+      ? "(max-width: 640px) calc(100vw - 32px), (max-width: 1060px) calc(100vw - 48px), 560px"
+      : "(max-width: 640px) calc(100vw - 32px), (max-width: 1060px) 46vw, 380px";
+  }
+  if (isHigh || /class="(?:pp-hero|page-banner|eq-strip)"/.test(before)) {
+    return "(max-width: 640px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), 960px";
+  }
+  if (/class="(?:as-card|mini-gallery|duo-imgs|gallery|seam-card)/.test(before)) {
+    return "(max-width: 640px) calc(100vw - 32px), (max-width: 860px) 46vw, 420px";
+  }
+  return "(max-width: 640px) calc(100vw - 32px), (max-width: 860px) calc(100vw - 36px), 480px";
+}
 function optimizeHtml(content, rel) {
   return content.replace('href="/assets/style.css"', `href="${assetUrls.css}"`).replace('src="/assets/app.js"', `src="${assetUrls.js}"`)
-    .replace(/<img\b[^>]*>/g, tag => {
+    .replace(/<img\b[^>]*>/g, (tag, offset, full) => {
       const src = tag.match(/\bsrc="([^"]+)"/)?.[1];
       const entry = media[src]; if (!entry) return tag;
+      const before = full.slice(Math.max(0, offset - 120), offset);
+      const sizes = imageSizes(rel, tag, before);
       const srcset = entry.variants.map(v => `${v.url} ${v.width}w`).join(', ');
-      const fallback = entry.variants.find(v => v.width >= 960) || entry.variants.at(-1);
-      return tag.replace(`src="${src}"`, `src="${fallback.url}" data-source="${src}" srcset="${srcset}" sizes="${imageSizes(rel)}"`);
+      const fallbackWidth = sizes.includes('960px') ? 960 : 640;
+      const fallback = entry.variants.find(v => v.width >= fallbackWidth) || entry.variants.at(-1);
+      return tag.replace(`src="${src}"`, `src="${fallback.url}" data-source="${src}" srcset="${srcset}" sizes="${sizes}"`);
     }).replace(/<link rel="preload" as="image"[^>]*>/g, tag => {
       const url = tag.match(/href="([^"]+)"/)?.[1]; const entry = media[url]; if (!entry) return tag;
-      return tag.replace(`href="${url}"`, `href="${(entry.variants.find(v => v.width >= 960)||entry.variants.at(-1)).url}" imagesrcset="${entry.variants.map(v => `${v.url} ${v.width}w`).join(', ')}" imagesizes="${imageSizes(rel)}" type="image/webp"`);
+      const sizes = imageSizes(rel, 'fetchpriority="high"', '');
+      const fallback = entry.variants.find(v => v.width >= (rel === 'index.html' ? 640 : 960)) || entry.variants.at(-1);
+      return tag.replace(`href="${url}"`, `href="${fallback.url}" imagesrcset="${entry.variants.map(v => `${v.url} ${v.width}w`).join(', ')}" imagesizes="${sizes}" type="image/webp"`);
     });
 }
 const OG = `/qfy-content/uploads/2019/12/711b4e3ef611d676aa22b38c17cf53e4.jpg`;
@@ -801,6 +820,7 @@ site-seo
 `);
 
 write("functions/api/rfq.js", fs.readFileSync(path.join(__dirname, "../shared/rfq-function.js"), "utf8"));
+write("functions/api/geo.js", fs.readFileSync(path.join(__dirname, "../shared/geo-function.js"), "utf8"));
 
 write("_headers", `# Cloudflare Pages cache & security headers
 /api/*

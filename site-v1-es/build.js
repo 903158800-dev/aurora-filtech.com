@@ -20,37 +20,52 @@ const TODAY = dates.esDefault || dates.default;
 const EN_DATE = dates.default;
 const OG = `/qfy-content/uploads/2019/12/711b4e3ef611d676aa22b38c17cf53e4.jpg`;
 const minifyCss = s => s.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*([{:;,}])\s*/g, "$1").replace(/;}/g, "}").replace(/\s+/g, " ").trim();
-const styleContent = `/* Aurora Filtech site-v1-es V1.2 */${minifyCss(CSS)}`;
+const sharedStyleContent = MOUNT_ES ? `/* Aurora Filtech V1.1 */${minifyCss(require("../site-v1/design").CSS)}` : `/* Aurora Filtech site-v1-es V1.2 */${minifyCss(CSS)}`;
 const assetHash = s => crypto.createHash("sha256").update(s).digest("hex").slice(0, 16);
 const assetUrls = {
-  css: `/assets/versioned/style-es.${assetHash(styleContent)}.css`,
+  css: MOUNT_ES ? `/assets/versioned/style.${assetHash(sharedStyleContent)}.css` : `/assets/versioned/style-es.${assetHash(sharedStyleContent)}.css`,
   js: `/assets/versioned/app-es.${assetHash(APP_JS)}.js`
 };
 const manifestPath = path.join(parentDir, "media-manifest.json");
 const media = MOUNT_ES && fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, "utf8")) : {};
-function imageSizes(rel) {
-  return rel === "index.html"
-    ? "(max-width: 640px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), 540px"
-    : "(max-width: 640px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), 1100px";
+function imageSizes(rel, tag = "", before = "") {
+  const isHigh = /\bfetchpriority="high"/i.test(tag);
+  if (rel === "index.html") {
+    return isHigh
+      ? "(max-width: 640px) calc(100vw - 32px), (max-width: 1060px) calc(100vw - 48px), 560px"
+      : "(max-width: 640px) calc(100vw - 32px), (max-width: 1060px) 46vw, 380px";
+  }
+  if (isHigh || /class="(?:pp-hero|page-banner|eq-strip)"/.test(before)) {
+    return "(max-width: 640px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), 960px";
+  }
+  if (/class="(?:as-card|mini-gallery|duo-imgs|gallery|seam-card)/.test(before)) {
+    return "(max-width: 640px) calc(100vw - 32px), (max-width: 860px) 46vw, 420px";
+  }
+  return "(max-width: 640px) calc(100vw - 32px), (max-width: 860px) calc(100vw - 36px), 480px";
 }
 function optimizeHtml(content, rel) {
   if (!MOUNT_ES) return content;
   return content
     .replace(`href="${PREFIX}/assets/style.css"`, `href="${assetUrls.css}"`)
     .replace(`src="${PREFIX}/assets/app.js"`, `src="${assetUrls.js}"`)
-    .replace(/<img\b[^>]*>/g, tag => {
+    .replace(/<img\b[^>]*>/g, (tag, offset, full) => {
       const src = tag.match(/\bsrc="([^"]+)"/)?.[1];
       const entry = media[src];
       if (!entry) return tag;
+      const before = full.slice(Math.max(0, offset - 120), offset);
+      const sizes = imageSizes(rel, tag, before);
       const srcset = entry.variants.map(v => `${v.url} ${v.width}w`).join(", ");
-      const fallback = entry.variants.find(v => v.width >= 960) || entry.variants.at(-1);
-      return tag.replace(`src="${src}"`, `src="${fallback.url}" data-source="${src}" srcset="${srcset}" sizes="${imageSizes(rel)}"`);
+      const fallbackWidth = sizes.includes("960px") ? 960 : 640;
+      const fallback = entry.variants.find(v => v.width >= fallbackWidth) || entry.variants.at(-1);
+      return tag.replace(`src="${src}"`, `src="${fallback.url}" data-source="${src}" srcset="${srcset}" sizes="${sizes}"`);
     })
     .replace(/<link rel="preload" as="image"[^>]*>/g, tag => {
       const url = tag.match(/href="([^"]+)"/)?.[1];
       const entry = media[url];
       if (!entry) return tag;
-      return tag.replace(`href="${url}"`, `href="${(entry.variants.find(v => v.width >= 960) || entry.variants.at(-1)).url}" imagesrcset="${entry.variants.map(v => `${v.url} ${v.width}w`).join(", ")}" imagesizes="${imageSizes(rel)}" type="image/webp"`);
+      const sizes = imageSizes(rel, 'fetchpriority="high"', "");
+      const fallback = entry.variants.find(v => v.width >= (rel === "index.html" ? 640 : 960)) || entry.variants.at(-1);
+      return tag.replace(`href="${url}"`, `href="${fallback.url}" imagesrcset="${entry.variants.map(v => `${v.url} ${v.width}w`).join(", ")}" imagesizes="${sizes}" type="image/webp"`);
     });
 }
 
@@ -513,11 +528,10 @@ ${rfqSection}`;
 if (MOUNT_ES) {
   const verDir = path.join(parentDir, "assets/versioned");
   fs.mkdirSync(verDir, { recursive: true });
-  fs.writeFileSync(path.join(parentDir, assetUrls.css.slice(1)), styleContent);
   fs.writeFileSync(path.join(parentDir, assetUrls.js.slice(1)), APP_JS);
   fs.rmSync(path.join(OUT, "assets"), { recursive: true, force: true });
 } else {
-  write("assets/style.css", styleContent);
+  write("assets/style.css", sharedStyleContent);
   write("assets/app.js", APP_JS);
 }
 write("index.html", layout({

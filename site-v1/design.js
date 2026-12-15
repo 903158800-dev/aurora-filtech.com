@@ -495,6 +495,48 @@ html{scroll-padding-top:calc(var(--nav-height) + 16px)}
  .rfq .hint{font-size:.9375rem}.cro-status-actions{gap:8px}
  .footer-grid{grid-template-columns:1fr;gap:28px}.footer-note{overflow-wrap:anywhere}
 }
+/* Unified bilingual extensions (ES typography, floating WhatsApp & Option A smart locale banner) */
+.hero-trust{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.8rem;font-weight:600;color:var(--ink-soft)}
+.hero-trust span{display:inline-flex;align-items:center;gap:5px}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:85;display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;background:#1F7A4C;color:#fff !important;font-weight:700;font-size:.88rem;letter-spacing:.01em;box-shadow:0 8px 26px rgba(28,43,51,.24);border:1.5px solid rgba(255,255,255,.22);text-decoration:none !important;transition:transform .2s,background .2s}
+.wa-float:hover{background:#165B38;transform:translateY(-2px);text-decoration:none !important}
+.wa-float svg{width:20px;height:20px;fill:currentColor;flex:none}
+html[lang="es"] .hero h1{font-size:clamp(2.05rem,3.9vw,3.05rem);line-height:1.14}
+html[lang="es"] .nav{gap:16px}
+html[lang="es"] .nav-menu>a,html[lang="es"] .nav-menu .has-sub>a{font-size:.84rem;padding:8px 10px}
+html[lang="es"] .nav-cta{padding:8px 15px !important}
+html[lang="es"] .ind-strip a{display:flex;align-items:center;justify-content:center;line-height:1.25}
+@media(max-width:1120px){
+ html[lang="es"] .nav{padding:12px 20px}
+ html[lang="es"] .nav-menu{display:none}
+ html[lang="es"] .nav-menu.open{display:flex;position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - var(--nav-height) - 8px);max-height:calc(100dvh - var(--nav-height) - 8px);overflow-y:auto;overscroll-behavior:contain;background:var(--surface);flex-direction:column;align-items:stretch;padding:10px 20px 20px;border-bottom:1px solid var(--line)}
+ html[lang="es"] .nav-menu a{min-height:44px;display:flex;align-items:center}
+ html[lang="es"] .nav-menu .has-sub>.sub{display:block;position:static;box-shadow:none;border:0;min-width:0;padding:0 0 0 16px}
+ html[lang="es"] .nav-burger{display:block;margin-left:auto;flex-shrink:0;min-height:44px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;color:var(--ink);cursor:pointer}
+}
+@media(max-width:640px){
+ .wa-float{right:14px;bottom:14px;padding:10px 14px;font-size:.82rem}
+ html[lang="es"] .footer-bottom{padding-bottom:68px}
+}
+.geo-banner{background:var(--teal-deep);color:#F7F4EE;border-bottom:1px solid rgba(196,162,101,.4);font-size:.88rem}
+.geo-banner-in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;position:relative}
+.geo-banner-msg{display:block;line-height:1.45}
+.geo-banner-msg strong{color:#fff}
+.geo-banner-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.geo-banner-cta{display:inline-flex;align-items:center;padding:6px 15px;border-radius:999px;background:var(--gold);color:#1C2B33 !important;font-weight:700;font-size:.82rem;text-decoration:none !important;white-space:nowrap}
+.geo-banner-cta:hover{background:var(--gold-soft)}
+.geo-banner-stay{background:transparent;border:1px solid rgba(255,255,255,.35);color:#F7F4EE;border-radius:999px;padding:5px 13px;font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;white-space:nowrap}
+.geo-banner-stay:hover{background:rgba(255,255,255,.12)}
+.geo-banner-close{background:transparent;border:none;color:rgba(255,255,255,.78);font-size:1.15rem;line-height:1;padding:4px 6px;cursor:pointer}
+.geo-banner-close:hover{color:#fff}
+@media(max-width:640px){
+ .geo-banner-in{padding:9px 38px 10px 16px;gap:7px}
+ .geo-banner-msg{font-size:.82rem}
+ .geo-banner-sub{display:none}
+ .geo-banner-cta{padding:5px 12px;font-size:.78rem}
+ .geo-banner-stay{padding:4px 11px;font-size:.76rem}
+ .geo-banner-close{position:absolute;top:6px;right:10px;padding:4px 8px}
+}
 `;
 
 const slugTitle = s => s.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
@@ -643,6 +685,7 @@ ${body}
   </div>
 </footer>
 <script src="/assets/app.js" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/api/*"}},{"not":{"href_matches":"/qfy-content/*"}}]},"eagerness":"moderate"}]}</script>
 </body>
 </html>`;
 }

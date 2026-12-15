@@ -12,12 +12,16 @@ const pages=files(root,true).filter(f=>f.endsWith('.html'));
 test('all generated pages reference existing assets and valid page targets',()=>{
   assert.equal(pages.length,52);
   const redirects=new Set(fs.readFileSync(path.join(root,'_redirects'),'utf8').split('\n').map(l=>l.split(' ')[0]));
+  const cssHrefs=new Set();
   for(const page of pages){
     const html=fs.readFileSync(page,'utf8');
     const rel=path.relative(root,page).split(path.sep).join('/');
     const isEs=rel.startsWith('es/');
-    assert.match(html,isEs ? /\/assets\/versioned\/style-es\.[a-f0-9]{16}\.css/ : /\/assets\/versioned\/style\.[a-f0-9]{16}\.css/);
+    const cssMatch=html.match(/\/assets\/versioned\/style\.[a-f0-9]{16}\.css/);
+    assert.ok(cssMatch, `Missing shared versioned style.css on ${rel}`);
+    cssHrefs.add(cssMatch[0]);
     assert.match(html,isEs ? /\/assets\/versioned\/app-es\.[a-f0-9]{16}\.js/ : /\/assets\/versioned\/app\.[a-f0-9]{16}\.js/);
+    assert.match(html,/<script type="speculationrules">/);
     assert.match(html,isEs ? /<html lang="es">/ : /<html lang="en">/);
     if(!page.endsWith('404.html')){
       assert.match(html,/<link rel="alternate" hreflang="en" href="https:\/\/www\.aurora-filtech\.com\/[^"]*">/);
@@ -33,6 +37,7 @@ test('all generated pages reference existing assets and valid page targets',()=>
     if(!page.endsWith('404.html'))assert.equal((html.match(/<h1\b/g)||[]).length,1);
     const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length,page);
   }
+  assert.equal(cssHrefs.size,1,'EN and ES must share one identical versioned CSS file for 0ms language switching');
 });
 test('responsive image variants exist and fit their original width',()=>{
   const manifest=JSON.parse(fs.readFileSync(path.join(root,'media-manifest.json'),'utf8'));
@@ -54,4 +59,7 @@ test('upload output contains no application source or secrets',()=>{
   assert.match(smIndex,/\/sitemap\.xml/);
   assert.match(smIndex,/\/es\/sitemap\.xml/);
   assert.match(smIndex,/\/es\/sitemap-image\.xml/);
+  const sharedGeo=fs.readFileSync(path.resolve(root,'../shared/geo-function.js'),'utf8');
+  assert.equal(fs.readFileSync(path.resolve(root,'../functions/api/geo.js'),'utf8'),sharedGeo);
+  assert.equal(fs.readFileSync(path.join(root,'functions/api/geo.js'),'utf8'),sharedGeo);
 });

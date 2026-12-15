@@ -30,7 +30,7 @@ async function main() {
     const bytes=fs.readFileSync(source);
     const meta=await sharp(bytes).metadata();
     const hash=crypto.createHash('sha256').update(bytes).update('webp-q80-v1').digest('hex').slice(0,16);
-    const widths=[...new Set([320,640,960,1280,meta.width].filter(w=>w<=meta.width&&w<=1600))].sort((a,b)=>a-b);
+    const widths=[...new Set([320,480,640,960,1280,meta.width].filter(w=>w<=meta.width&&w<=1280))].sort((a,b)=>a-b);
     if (!widths.length) widths.push(meta.width);
     const variants=[];
     for(const width of widths){
@@ -68,6 +68,7 @@ async function main() {
     const target=path.join(output,relative);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(source,target);
   }
   fs.writeFileSync(path.join(root,'functions/api/rfq.js'),fs.readFileSync(path.join(root,'shared/rfq-function.js')));
+  fs.writeFileSync(path.join(root,'functions/api/geo.js'),fs.readFileSync(path.join(root,'shared/geo-function.js')));
   const original=Object.values(manifest).reduce((n,i)=>n+i.originalBytes,0);
   const optimized=Object.values(manifest).reduce((n,i)=>n+i.variants.at(-1).bytes,0);
   console.log(JSON.stringify({output,optimizedImages:images.size,originalBytes:original,largestWebpBytes:optimized,reduction:Math.round((1-optimized/original)*100)+'%'}));

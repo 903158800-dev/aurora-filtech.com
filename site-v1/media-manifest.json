@@ -10,6 +10,11 @@
         "bytes": 9770
       },
       {
+        "url": "/assets/versioned/img-1e1780424cdaba22-480.webp",
+        "width": 480,
+        "bytes": 19778
+      },
+      {
         "url": "/assets/versioned/img-1e1780424cdaba22-640.webp",
         "width": 640,
         "bytes": 32102
@@ -23,11 +28,6 @@
         "url": "/assets/versioned/img-1e1780424cdaba22-1280.webp",
         "width": 1280,
         "bytes": 105206
-      },
-      {
-        "url": "/assets/versioned/img-1e1780424cdaba22-1400.webp",
-        "width": 1400,
-        "bytes": 126500
       }
     ]
   },
@@ -40,6 +40,11 @@
         "url": "/assets/versioned/img-40586189d6eaed5e-320.webp",
         "width": 320,
         "bytes": 7178
+      },
+      {
+        "url": "/assets/versioned/img-40586189d6eaed5e-480.webp",
+        "width": 480,
+        "bytes": 13688
       },
       {
         "url": "/assets/versioned/img-40586189d6eaed5e-640.webp",
@@ -55,11 +60,6 @@
         "url": "/assets/versioned/img-40586189d6eaed5e-1280.webp",
         "width": 1280,
         "bytes": 62208
-      },
-      {
-        "url": "/assets/versioned/img-40586189d6eaed5e-1300.webp",
-        "width": 1300,
-        "bytes": 66434
       }
     ]
   },
@@ -72,6 +72,11 @@
         "url": "/assets/versioned/img-6c3a7df4f1578fab-320.webp",
         "width": 320,
         "bytes": 6628
+      },
+      {
+        "url": "/assets/versioned/img-6c3a7df4f1578fab-480.webp",
+        "width": 480,
+        "bytes": 12942
       },
       {
         "url": "/assets/versioned/img-6c3a7df4f1578fab-640.webp",
@@ -87,11 +92,6 @@
         "url": "/assets/versioned/img-6c3a7df4f1578fab-1280.webp",
         "width": 1280,
         "bytes": 64006
-      },
-      {
-        "url": "/assets/versioned/img-6c3a7df4f1578fab-1300.webp",
-        "width": 1300,
-        "bytes": 67830
       }
     ]
   },
@@ -104,6 +104,11 @@
         "url": "/assets/versioned/img-ff90be4b7f50f450-320.webp",
         "width": 320,
         "bytes": 6840
+      },
+      {
+        "url": "/assets/versioned/img-ff90be4b7f50f450-480.webp",
+        "width": 480,
+        "bytes": 13096
       },
       {
         "url": "/assets/versioned/img-ff90be4b7f50f450-640.webp",
@@ -119,11 +124,6 @@
         "url": "/assets/versioned/img-ff90be4b7f50f450-1280.webp",
         "width": 1280,
         "bytes": 66068
-      },
-      {
-        "url": "/assets/versioned/img-ff90be4b7f50f450-1300.webp",
-        "width": 1300,
-        "bytes": 70930
       }
     ]
   },
@@ -136,6 +136,11 @@
         "url": "/assets/versioned/img-5af7e1e263c354d4-320.webp",
         "width": 320,
         "bytes": 7524
+      },
+      {
+        "url": "/assets/versioned/img-5af7e1e263c354d4-480.webp",
+        "width": 480,
+        "bytes": 13972
       },
       {
         "url": "/assets/versioned/img-5af7e1e263c354d4-640.webp",
@@ -151,11 +156,6 @@
         "url": "/assets/versioned/img-5af7e1e263c354d4-1280.webp",
         "width": 1280,
         "bytes": 62940
-      },
-      {
-        "url": "/assets/versioned/img-5af7e1e263c354d4-1300.webp",
-        "width": 1300,
-        "bytes": 66966
       }
     ]
   },
@@ -168,6 +168,11 @@
         "url": "/assets/versioned/img-df635dc531aa224f-320.webp",
         "width": 320,
         "bytes": 7280
+      },
+      {
+        "url": "/assets/versioned/img-df635dc531aa224f-480.webp",
+        "width": 480,
+        "bytes": 13730
       },
       {
         "url": "/assets/versioned/img-df635dc531aa224f-640.webp",
@@ -183,11 +188,6 @@
         "url": "/assets/versioned/img-df635dc531aa224f-1280.webp",
         "width": 1280,
         "bytes": 56076
-      },
-      {
-        "url": "/assets/versioned/img-df635dc531aa224f-1300.webp",
-        "width": 1300,
-        "bytes": 57420
       }
     ]
   },
@@ -200,6 +200,11 @@
         "url": "/assets/versioned/img-bf71654244d2f683-320.webp",
         "width": 320,
         "bytes": 14510
+      },
+      {
+        "url": "/assets/versioned/img-bf71654244d2f683-480.webp",
+        "width": 480,
+        "bytes": 27482
       },
       {
         "url": "/assets/versioned/img-bf71654244d2f683-640.webp",
@@ -229,6 +234,11 @@
         "bytes": 11456
       },
       {
+        "url": "/assets/versioned/img-5e0a27925ac2ef99-480.webp",
+        "width": 480,
+        "bytes": 22916
+      },
+      {
         "url": "/assets/versioned/img-5e0a27925ac2ef99-640.webp",
         "width": 640,
         "bytes": 37284
@@ -254,6 +264,11 @@
         "url": "/assets/versioned/img-cf1d28ef26c1fd59-320.webp",
         "width": 320,
         "bytes": 23638
+      },
+      {
+        "url": "/assets/versioned/img-cf1d28ef26c1fd59-480.webp",
+        "width": 480,
+        "bytes": 56880
       },
       {
         "url": "/assets/versioned/img-cf1d28ef26c1fd59-640.webp",
@@ -317,6 +332,11 @@
         "bytes": 27660
       },
       {
+        "url": "/assets/versioned/img-5b6cb907bb315084-480.webp",
+        "width": 480,
+        "bytes": 53592
+      },
+      {
         "url": "/assets/versioned/img-5b6cb907bb315084-640.webp",
         "width": 640,
         "bytes": 83790
@@ -344,6 +364,11 @@
         "bytes": 22620
       },
       {
+        "url": "/assets/versioned/img-04585a80664017d7-480.webp",
+        "width": 480,
+        "bytes": 43586
+      },
+      {
         "url": "/assets/versioned/img-04585a80664017d7-539.webp",
         "width": 539,
         "bytes": 50366
@@ -359,6 +384,11 @@
         "url": "/assets/versioned/img-e048ae010ee6439a-320.webp",
         "width": 320,
         "bytes": 26358
+      },
+      {
+        "url": "/assets/versioned/img-e048ae010ee6439a-480.webp",
+        "width": 480,
+        "bytes": 49362
       },
       {
         "url": "/assets/versioned/img-e048ae010ee6439a-500.webp",
@@ -378,6 +408,11 @@
         "bytes": 14696
       },
       {
+        "url": "/assets/versioned/img-968d825047eddc43-480.webp",
+        "width": 480,
+        "bytes": 28036
+      },
+      {
         "url": "/assets/versioned/img-968d825047eddc43-640.webp",
         "width": 640,
         "bytes": 47276
@@ -393,6 +428,11 @@
         "url": "/assets/versioned/img-e5aacf7cd1c93b64-320.webp",
         "width": 320,
         "bytes": 20716
+      },
+      {
+        "url": "/assets/versioned/img-e5aacf7cd1c93b64-480.webp",
+        "width": 480,
+        "bytes": 36658
       },
       {
         "url": "/assets/versioned/img-e5aacf7cd1c93b64-640.webp",
@@ -420,6 +460,11 @@
         "url": "/assets/versioned/img-79fbc10f27bc35f3-320.webp",
         "width": 320,
         "bytes": 16480
+      },
+      {
+        "url": "/assets/versioned/img-79fbc10f27bc35f3-480.webp",
+        "width": 480,
+        "bytes": 25484
       },
       {
         "url": "/assets/versioned/img-79fbc10f27bc35f3-640.webp",
@@ -466,6 +511,11 @@
         "bytes": 19262
       },
       {
+        "url": "/assets/versioned/img-89e479e46aa1e765-480.webp",
+        "width": 480,
+        "bytes": 43646
+      },
+      {
         "url": "/assets/versioned/img-89e479e46aa1e765-640.webp",
         "width": 640,
         "bytes": 74524
@@ -479,11 +529,6 @@
         "url": "/assets/versioned/img-89e479e46aa1e765-1280.webp",
         "width": 1280,
         "bytes": 225686
-      },
-      {
-        "url": "/assets/versioned/img-89e479e46aa1e765-1400.webp",
-        "width": 1400,
-        "bytes": 262444
       }
     ]
   },
@@ -496,6 +541,11 @@
         "url": "/assets/versioned/img-50d1f723d707df67-320.webp",
         "width": 320,
         "bytes": 35308
+      },
+      {
+        "url": "/assets/versioned/img-50d1f723d707df67-480.webp",
+        "width": 480,
+        "bytes": 64626
       },
       {
         "url": "/assets/versioned/img-50d1f723d707df67-640.webp",
@@ -525,6 +575,11 @@
         "bytes": 35088
       },
       {
+        "url": "/assets/versioned/img-a1a000402a8d98c9-480.webp",
+        "width": 480,
+        "bytes": 69980
+      },
+      {
         "url": "/assets/versioned/img-a1a000402a8d98c9-640.webp",
         "width": 640,
         "bytes": 107406
@@ -552,6 +607,11 @@
         "bytes": 35234
       },
       {
+        "url": "/assets/versioned/img-86399eef5cc91aa6-480.webp",
+        "width": 480,
+        "bytes": 74258
+      },
+      {
         "url": "/assets/versioned/img-86399eef5cc91aa6-500.webp",
         "width": 500,
         "bytes": 77694
@@ -567,6 +627,11 @@
         "url": "/assets/versioned/img-a5d38d4b72b48b65-320.webp",
         "width": 320,
         "bytes": 26776
+      },
+      {
+        "url": "/assets/versioned/img-a5d38d4b72b48b65-480.webp",
+        "width": 480,
+        "bytes": 51422
       },
       {
         "url": "/assets/versioned/img-a5d38d4b72b48b65-640.webp",
@@ -589,6 +654,11 @@
         "url": "/assets/versioned/img-14d4d66407b4b0e1-320.webp",
         "width": 320,
         "bytes": 26534
+      },
+      {
+        "url": "/assets/versioned/img-14d4d66407b4b0e1-480.webp",
+        "width": 480,
+        "bytes": 53526
       },
       {
         "url": "/assets/versioned/img-14d4d66407b4b0e1-640.webp",
@@ -616,6 +686,11 @@
         "url": "/assets/versioned/img-1bf2b81e427489df-320.webp",
         "width": 320,
         "bytes": 31478
+      },
+      {
+        "url": "/assets/versioned/img-1bf2b81e427489df-480.webp",
+        "width": 480,
+        "bytes": 60572
       },
       {
         "url": "/assets/versioned/img-1bf2b81e427489df-490.webp",
@@ -652,6 +727,11 @@
         "bytes": 39834
       },
       {
+        "url": "/assets/versioned/img-909e1bf8984a02b7-480.webp",
+        "width": 480,
+        "bytes": 83772
+      },
+      {
         "url": "/assets/versioned/img-909e1bf8984a02b7-640.webp",
         "width": 640,
         "bytes": 128916
@@ -672,6 +752,11 @@
         "url": "/assets/versioned/img-9d19141650777333-320.webp",
         "width": 320,
         "bytes": 29900
+      },
+      {
+        "url": "/assets/versioned/img-9d19141650777333-480.webp",
+        "width": 480,
+        "bytes": 71922
       },
       {
         "url": "/assets/versioned/img-9d19141650777333-561.webp",
@@ -742,6 +827,11 @@
         "bytes": 14930
       },
       {
+        "url": "/assets/versioned/img-4e82b37ffe4bedd6-480.webp",
+        "width": 480,
+        "bytes": 31148
+      },
+      {
         "url": "/assets/versioned/img-4e82b37ffe4bedd6-640.webp",
         "width": 640,
         "bytes": 48990
@@ -762,6 +852,11 @@
         "url": "/assets/versioned/img-0c8f57207288b0a8-320.webp",
         "width": 320,
         "bytes": 17582
+      },
+      {
+        "url": "/assets/versioned/img-0c8f57207288b0a8-480.webp",
+        "width": 480,
+        "bytes": 52300
       },
       {
         "url": "/assets/versioned/img-0c8f57207288b0a8-640.webp",
@@ -786,6 +881,11 @@
         "bytes": 4306
       },
       {
+        "url": "/assets/versioned/img-6274c4026f6ff862-480.webp",
+        "width": 480,
+        "bytes": 12344
+      },
+      {
         "url": "/assets/versioned/img-6274c4026f6ff862-640.webp",
         "width": 640,
         "bytes": 23502
@@ -806,6 +906,11 @@
         "url": "/assets/versioned/img-60606338bd5f03cc-320.webp",
         "width": 320,
         "bytes": 9688
+      },
+      {
+        "url": "/assets/versioned/img-60606338bd5f03cc-480.webp",
+        "width": 480,
+        "bytes": 19422
       },
       {
         "url": "/assets/versioned/img-60606338bd5f03cc-640.webp",
@@ -835,6 +940,11 @@
         "bytes": 7410
       },
       {
+        "url": "/assets/versioned/img-f4d56a43b6330bf1-480.webp",
+        "width": 480,
+        "bytes": 16468
+      },
+      {
         "url": "/assets/versioned/img-f4d56a43b6330bf1-640.webp",
         "width": 640,
         "bytes": 27282
@@ -855,6 +965,11 @@
         "url": "/assets/versioned/img-250e6e089fb6d765-320.webp",
         "width": 320,
         "bytes": 10290
+      },
+      {
+        "url": "/assets/versioned/img-250e6e089fb6d765-480.webp",
+        "width": 480,
+        "bytes": 20378
       },
       {
         "url": "/assets/versioned/img-250e6e089fb6d765-640.webp",
@@ -879,6 +994,11 @@
         "bytes": 12670
       },
       {
+        "url": "/assets/versioned/img-e4755061e55fdf78-480.webp",
+        "width": 480,
+        "bytes": 22476
+      },
+      {
         "url": "/assets/versioned/img-e4755061e55fdf78-640.webp",
         "width": 640,
         "bytes": 32892
@@ -899,6 +1019,11 @@
         "url": "/assets/versioned/img-b6bd6bd85cd45807-320.webp",
         "width": 320,
         "bytes": 10970
+      },
+      {
+        "url": "/assets/versioned/img-b6bd6bd85cd45807-480.webp",
+        "width": 480,
+        "bytes": 19238
       },
       {
         "url": "/assets/versioned/img-b6bd6bd85cd45807-640.webp",
@@ -923,6 +1048,11 @@
         "bytes": 14618
       },
       {
+        "url": "/assets/versioned/img-a74338eda08fb6bb-480.webp",
+        "width": 480,
+        "bytes": 28774
+      },
+      {
         "url": "/assets/versioned/img-a74338eda08fb6bb-640.webp",
         "width": 640,
         "bytes": 45056
@@ -943,6 +1073,11 @@
         "url": "/assets/versioned/img-be8ba2d0b4931d85-320.webp",
         "width": 320,
         "bytes": 9086
+      },
+      {
+        "url": "/assets/versioned/img-be8ba2d0b4931d85-480.webp",
+        "width": 480,
+        "bytes": 15768
       },
       {
         "url": "/assets/versioned/img-be8ba2d0b4931d85-640.webp",
@@ -984,6 +1119,11 @@
         "bytes": 18730
       },
       {
+        "url": "/assets/versioned/img-cf1b7fe46bbd8d4c-480.webp",
+        "width": 480,
+        "bytes": 37866
+      },
+      {
         "url": "/assets/versioned/img-cf1b7fe46bbd8d4c-640.webp",
         "width": 640,
         "bytes": 61564
@@ -1011,6 +1151,11 @@
         "bytes": 20132
       },
       {
+        "url": "/assets/versioned/img-bc8b09ed4e92a1f0-480.webp",
+        "width": 480,
+        "bytes": 45622
+      },
+      {
         "url": "/assets/versioned/img-bc8b09ed4e92a1f0-500.webp",
         "width": 500,
         "bytes": 51646
@@ -1026,6 +1171,11 @@
         "url": "/assets/versioned/img-aeab45e740cad6e4-320.webp",
         "width": 320,
         "bytes": 15556
+      },
+      {
+        "url": "/assets/versioned/img-aeab45e740cad6e4-480.webp",
+        "width": 480,
+        "bytes": 31490
       },
       {
         "url": "/assets/versioned/img-aeab45e740cad6e4-640.webp",
@@ -1072,6 +1222,11 @@
         "bytes": 9074
       },
       {
+        "url": "/assets/versioned/img-eb54970193480cbf-480.webp",
+        "width": 480,
+        "bytes": 17220
+      },
+      {
         "url": "/assets/versioned/img-eb54970193480cbf-640.webp",
         "width": 640,
         "bytes": 26350
@@ -1099,6 +1254,11 @@
         "bytes": 8368
       },
       {
+        "url": "/assets/versioned/img-0962b3e7b2b70a4f-480.webp",
+        "width": 480,
+        "bytes": 14310
+      },
+      {
         "url": "/assets/versioned/img-0962b3e7b2b70a4f-640.webp",
         "width": 640,
         "bytes": 20516
@@ -1119,6 +1279,11 @@
         "url": "/assets/versioned/img-10d7ed61a7fda60c-320.webp",
         "width": 320,
         "bytes": 8400
+      },
+      {
+        "url": "/assets/versioned/img-10d7ed61a7fda60c-480.webp",
+        "width": 480,
+        "bytes": 15370
       },
       {
         "url": "/assets/versioned/img-10d7ed61a7fda60c-640.webp",
@@ -1146,6 +1311,11 @@
         "url": "/assets/versioned/img-d2c7ed557a70ea1c-320.webp",
         "width": 320,
         "bytes": 5130
+      },
+      {
+        "url": "/assets/versioned/img-d2c7ed557a70ea1c-480.webp",
+        "width": 480,
+        "bytes": 8374
       },
       {
         "url": "/assets/versioned/img-d2c7ed557a70ea1c-524.webp",
@@ -1177,6 +1347,11 @@
         "bytes": 6756
       },
       {
+        "url": "/assets/versioned/img-e413c4a5ffc6d262-480.webp",
+        "width": 480,
+        "bytes": 11718
+      },
+      {
         "url": "/assets/versioned/img-e413c4a5ffc6d262-524.webp",
         "width": 524,
         "bytes": 15216
@@ -1206,6 +1381,11 @@
         "bytes": 4284
       },
       {
+        "url": "/assets/versioned/img-5d08efc467d73cd7-480.webp",
+        "width": 480,
+        "bytes": 7478
+      },
+      {
         "url": "/assets/versioned/img-5d08efc467d73cd7-524.webp",
         "width": 524,
         "bytes": 9174
@@ -1233,6 +1413,11 @@
         "url": "/assets/versioned/img-abb1403093e4030e-320.webp",
         "width": 320,
         "bytes": 4970
+      },
+      {
+        "url": "/assets/versioned/img-abb1403093e4030e-480.webp",
+        "width": 480,
+        "bytes": 8300
       },
       {
         "url": "/assets/versioned/img-abb1403093e4030e-524.webp",
@@ -1300,6 +1485,11 @@
         "bytes": 8220
       },
       {
+        "url": "/assets/versioned/img-a759aea4d3493176-480.webp",
+        "width": 480,
+        "bytes": 16088
+      },
+      {
         "url": "/assets/versioned/img-a759aea4d3493176-640.webp",
         "width": 640,
         "bytes": 25152
@@ -1320,6 +1510,11 @@
         "url": "/assets/versioned/img-63af06cc1064412d-320.webp",
         "width": 320,
         "bytes": 9212
+      },
+      {
+        "url": "/assets/versioned/img-63af06cc1064412d-480.webp",
+        "width": 480,
+        "bytes": 33956
       },
       {
         "url": "/assets/versioned/img-63af06cc1064412d-640.webp",
@@ -1361,6 +1556,11 @@
         "bytes": 24752
       },
       {
+        "url": "/assets/versioned/img-3e9c8ac91621e8c1-480.webp",
+        "width": 480,
+        "bytes": 46342
+      },
+      {
         "url": "/assets/versioned/img-3e9c8ac91621e8c1-640.webp",
         "width": 640,
         "bytes": 68898
@@ -1381,6 +1581,11 @@
         "url": "/assets/versioned/img-7ee54be4b3e1e4e9-320.webp",
         "width": 320,
         "bytes": 6984
+      },
+      {
+        "url": "/assets/versioned/img-7ee54be4b3e1e4e9-480.webp",
+        "width": 480,
+        "bytes": 13916
       },
       {
         "url": "/assets/versioned/img-7ee54be4b3e1e4e9-640.webp",
@@ -1439,6 +1644,11 @@
         "bytes": 12512
       },
       {
+        "url": "/assets/versioned/img-407247a74d03b499-480.webp",
+        "width": 480,
+        "bytes": 24650
+      },
+      {
         "url": "/assets/versioned/img-407247a74d03b499-640.webp",
         "width": 640,
         "bytes": 39566
@@ -1466,6 +1676,11 @@
         "bytes": 7928
       },
       {
+        "url": "/assets/versioned/img-550c86e037a24aad-480.webp",
+        "width": 480,
+        "bytes": 15442
+      },
+      {
         "url": "/assets/versioned/img-550c86e037a24aad-640.webp",
         "width": 640,
         "bytes": 25084
@@ -1488,6 +1703,11 @@
         "bytes": 27584
       },
       {
+        "url": "/assets/versioned/img-e1f5003115f2b4fe-480.webp",
+        "width": 480,
+        "bytes": 60406
+      },
+      {
         "url": "/assets/versioned/img-e1f5003115f2b4fe-500.webp",
         "width": 500,
         "bytes": 65696
@@ -1503,6 +1723,11 @@
         "url": "/assets/versioned/img-704a4e150e231a4f-320.webp",
         "width": 320,
         "bytes": 19600
+      },
+      {
+        "url": "/assets/versioned/img-704a4e150e231a4f-480.webp",
+        "width": 480,
+        "bytes": 40096
       },
       {
         "url": "/assets/versioned/img-704a4e150e231a4f-500.webp",
@@ -1522,6 +1747,11 @@
         "bytes": 23668
       },
       {
+        "url": "/assets/versioned/img-ad11f05241f2fdc9-480.webp",
+        "width": 480,
+        "bytes": 50492
+      },
+      {
         "url": "/assets/versioned/img-ad11f05241f2fdc9-500.webp",
         "width": 500,
         "bytes": 56576
@@ -1539,6 +1769,11 @@
         "bytes": 27762
       },
       {
+        "url": "/assets/versioned/img-797e0b84b4d8d2fe-480.webp",
+        "width": 480,
+        "bytes": 60564
+      },
+      {
         "url": "/assets/versioned/img-797e0b84b4d8d2fe-500.webp",
         "width": 500,
         "bytes": 66558
@@ -1554,6 +1789,11 @@
         "url": "/assets/versioned/img-af27a01cc4c5e935-320.webp",
         "width": 320,
         "bytes": 11212
+      },
+      {
+        "url": "/assets/versioned/img-af27a01cc4c5e935-480.webp",
+        "width": 480,
+        "bytes": 22154
       },
       {
         "url": "/assets/versioned/img-af27a01cc4c5e935-640.webp",
@@ -1583,6 +1823,11 @@
         "bytes": 7798
       },
       {
+        "url": "/assets/versioned/img-6baba3caeb536aa4-480.webp",
+        "width": 480,
+        "bytes": 14190
+      },
+      {
         "url": "/assets/versioned/img-6baba3caeb536aa4-500.webp",
         "width": 500,
         "bytes": 15484
@@ -1598,6 +1843,11 @@
         "url": "/assets/versioned/img-657444b042e74a88-320.webp",
         "width": 320,
         "bytes": 35296
+      },
+      {
+        "url": "/assets/versioned/img-657444b042e74a88-480.webp",
+        "width": 480,
+        "bytes": 67142
       },
       {
         "url": "/assets/versioned/img-657444b042e74a88-500.webp",
@@ -1617,6 +1867,11 @@
         "bytes": 30072
       },
       {
+        "url": "/assets/versioned/img-f0ea9b57f1228d91-480.webp",
+        "width": 480,
+        "bytes": 50594
+      },
+      {
         "url": "/assets/versioned/img-f0ea9b57f1228d91-500.webp",
         "width": 500,
         "bytes": 46068
@@ -1632,6 +1887,11 @@
         "url": "/assets/versioned/img-69c8520eea56b10e-320.webp",
         "width": 320,
         "bytes": 8024
+      },
+      {
+        "url": "/assets/versioned/img-69c8520eea56b10e-480.webp",
+        "width": 480,
+        "bytes": 14200
       },
       {
         "url": "/assets/versioned/img-69c8520eea56b10e-640.webp",
@@ -1661,6 +1921,11 @@
         "bytes": 7552
       },
       {
+        "url": "/assets/versioned/img-319af8c3dfb8d114-480.webp",
+        "width": 480,
+        "bytes": 29814
+      },
+      {
         "url": "/assets/versioned/img-319af8c3dfb8d114-640.webp",
         "width": 640,
         "bytes": 69306
@@ -1688,6 +1953,11 @@
         "bytes": 8084
       },
       {
+        "url": "/assets/versioned/img-51c41c3dea919f25-480.webp",
+        "width": 480,
+        "bytes": 19394
+      },
+      {
         "url": "/assets/versioned/img-51c41c3dea919f25-640.webp",
         "width": 640,
         "bytes": 32226
@@ -1713,6 +1983,11 @@
         "url": "/assets/versioned/img-dfec6c49655cc486-320.webp",
         "width": 320,
         "bytes": 12414
+      },
+      {
+        "url": "/assets/versioned/img-dfec6c49655cc486-480.webp",
+        "width": 480,
+        "bytes": 23986
       },
       {
         "url": "/assets/versioned/img-dfec6c49655cc486-591.webp",
@@ -1749,6 +2024,11 @@
         "bytes": 24428
       },
       {
+        "url": "/assets/versioned/img-edf89b41922e407c-480.webp",
+        "width": 480,
+        "bytes": 48824
+      },
+      {
         "url": "/assets/versioned/img-edf89b41922e407c-500.webp",
         "width": 500,
         "bytes": 53830
@@ -1764,6 +2044,11 @@
         "url": "/assets/versioned/img-016b0a85cb49939f-320.webp",
         "width": 320,
         "bytes": 12936
+      },
+      {
+        "url": "/assets/versioned/img-016b0a85cb49939f-480.webp",
+        "width": 480,
+        "bytes": 22444
       },
       {
         "url": "/assets/versioned/img-016b0a85cb49939f-640.webp",
@@ -1793,6 +2078,11 @@
         "bytes": 13616
       },
       {
+        "url": "/assets/versioned/img-1f1c6e5874bf33f9-480.webp",
+        "width": 480,
+        "bytes": 26748
+      },
+      {
         "url": "/assets/versioned/img-1f1c6e5874bf33f9-640.webp",
         "width": 640,
         "bytes": 42148
@@ -1818,6 +2108,11 @@
         "url": "/assets/versioned/img-51875f300441dad1-320.webp",
         "width": 320,
         "bytes": 17012
+      },
+      {
+        "url": "/assets/versioned/img-51875f300441dad1-480.webp",
+        "width": 480,
+        "bytes": 34298
       },
       {
         "url": "/assets/versioned/img-51875f300441dad1-640.webp",
@@ -1915,6 +2210,11 @@
         "bytes": 2818
       },
       {
+        "url": "/assets/versioned/img-8f35fa698c6c6576-480.webp",
+        "width": 480,
+        "bytes": 4790
+      },
+      {
         "url": "/assets/versioned/img-8f35fa698c6c6576-640.webp",
         "width": 640,
         "bytes": 7318
@@ -1935,6 +2235,11 @@
         "url": "/assets/versioned/img-64121a5cb8c597b3-320.webp",
         "width": 320,
         "bytes": 8092
+      },
+      {
+        "url": "/assets/versioned/img-64121a5cb8c597b3-480.webp",
+        "width": 480,
+        "bytes": 16754
       },
       {
         "url": "/assets/versioned/img-64121a5cb8c597b3-640.webp",
@@ -2010,6 +2315,11 @@
         "bytes": 12788
       },
       {
+        "url": "/assets/versioned/img-6b9a68c9579a1ac0-480.webp",
+        "width": 480,
+        "bytes": 25592
+      },
+      {
         "url": "/assets/versioned/img-6b9a68c9579a1ac0-640.webp",
         "width": 640,
         "bytes": 47904
@@ -2032,6 +2342,11 @@
         "bytes": 14432
       },
       {
+        "url": "/assets/versioned/img-313d10a419d27e34-480.webp",
+        "width": 480,
+        "bytes": 34762
+      },
+      {
         "url": "/assets/versioned/img-313d10a419d27e34-602.webp",
         "width": 602,
         "bytes": 70394
@@ -2047,6 +2362,11 @@
         "url": "/assets/versioned/img-1089b3b20f846ba1-320.webp",
         "width": 320,
         "bytes": 39132
+      },
+      {
+        "url": "/assets/versioned/img-1089b3b20f846ba1-480.webp",
+        "width": 480,
+        "bytes": 77012
       },
       {
         "url": "/assets/versioned/img-1089b3b20f846ba1-640.webp",
@@ -2083,6 +2403,11 @@
         "bytes": 15818
       },
       {
+        "url": "/assets/versioned/img-bf4d100891e1d2f2-480.webp",
+        "width": 480,
+        "bytes": 38320
+      },
+      {
         "url": "/assets/versioned/img-bf4d100891e1d2f2-640.webp",
         "width": 640,
         "bytes": 66392
@@ -2110,6 +2435,11 @@
         "bytes": 25150
       },
       {
+        "url": "/assets/versioned/img-404aac3d808da77c-480.webp",
+        "width": 480,
+        "bytes": 47432
+      },
+      {
         "url": "/assets/versioned/img-404aac3d808da77c-500.webp",
         "width": 500,
         "bytes": 52290
@@ -2125,6 +2455,11 @@
         "url": "/assets/versioned/img-747b13803b813321-320.webp",
         "width": 320,
         "bytes": 17862
+      },
+      {
+        "url": "/assets/versioned/img-747b13803b813321-480.webp",
+        "width": 480,
+        "bytes": 36192
       },
       {
         "url": "/assets/versioned/img-747b13803b813321-500.webp",
@@ -2144,6 +2479,11 @@
         "bytes": 36112
       },
       {
+        "url": "/assets/versioned/img-3f37dcc83eaaae1a-480.webp",
+        "width": 480,
+        "bytes": 68736
+      },
+      {
         "url": "/assets/versioned/img-3f37dcc83eaaae1a-500.webp",
         "width": 500,
         "bytes": 74090
@@ -2161,6 +2501,11 @@
         "bytes": 5746
       },
       {
+        "url": "/assets/versioned/img-2d9b43d32387cfe3-480.webp",
+        "width": 480,
+        "bytes": 12200
+      },
+      {
         "url": "/assets/versioned/img-2d9b43d32387cfe3-500.webp",
         "width": 500,
         "bytes": 13608
@@ -2176,6 +2521,11 @@
         "url": "/assets/versioned/img-193a3583439b9821-320.webp",
         "width": 320,
         "bytes": 30968
+      },
+      {
+        "url": "/assets/versioned/img-193a3583439b9821-480.webp",
+        "width": 480,
+        "bytes": 56184
       },
       {
         "url": "/assets/versioned/img-193a3583439b9821-640.webp",
@@ -2203,6 +2553,11 @@
         "url": "/assets/versioned/img-2c9f7c9323a5cecd-320.webp",
         "width": 320,
         "bytes": 23224
+      },
+      {
+        "url": "/assets/versioned/img-2c9f7c9323a5cecd-480.webp",
+        "width": 480,
+        "bytes": 52006
       },
       {
         "url": "/assets/versioned/img-2c9f7c9323a5cecd-500.webp",
@@ -2239,6 +2594,11 @@
         "bytes": 4686
       },
       {
+        "url": "/assets/versioned/img-cb6c379f37cdf4d8-480.webp",
+        "width": 480,
+        "bytes": 9208
+      },
+      {
         "url": "/assets/versioned/img-cb6c379f37cdf4d8-640.webp",
         "width": 640,
         "bytes": 16006
@@ -2273,6 +2633,11 @@
         "bytes": 9224
       },
       {
+        "url": "/assets/versioned/img-1888bbe6bbc30569-480.webp",
+        "width": 480,
+        "bytes": 18020
+      },
+      {
         "url": "/assets/versioned/img-1888bbe6bbc30569-500.webp",
         "width": 500,
         "bytes": 20546
@@ -2290,6 +2655,11 @@
         "bytes": 10926
       },
       {
+        "url": "/assets/versioned/img-449d16cbbbfe076a-480.webp",
+        "width": 480,
+        "bytes": 20514
+      },
+      {
         "url": "/assets/versioned/img-449d16cbbbfe076a-500.webp",
         "width": 500,
         "bytes": 22334
@@ -2305,6 +2675,11 @@
         "url": "/assets/versioned/img-f995d10c6ee9eca3-320.webp",
         "width": 320,
         "bytes": 3572
+      },
+      {
+        "url": "/assets/versioned/img-f995d10c6ee9eca3-480.webp",
+        "width": 480,
+        "bytes": 6960
       },
       {
         "url": "/assets/versioned/img-f995d10c6ee9eca3-640.webp",

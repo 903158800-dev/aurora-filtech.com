@@ -36,6 +36,75 @@
   document.querySelectorAll('.cro-btn-wa, .wa-float').forEach(function (link) {
     link.href = 'https://wa.me/8615206119266?text=' + encodeURIComponent(waMsg);
   });
+  // Option A: Non-blocking edge smart locale suggestion banner (zero SEO/Ads redirect risk)
+  (function initLocaleBanner() {
+    var getPref = function () {
+      var m = document.cookie.match(/(?:^|;\s*)aurora_lang=(en|es)(?:;|$)/);
+      return m ? m[1] : '';
+    };
+    var setPref = function (lang) {
+      document.cookie = 'aurora_lang=' + lang + '; Max-Age=15552000; Path=/; SameSite=Lax';
+    };
+    document.querySelectorAll('a[hreflang="en"]').forEach(function (a) {
+      a.addEventListener('click', function () { setPref('en'); });
+    });
+    var preview = new URLSearchParams(location.search).get('geo_preview');
+    if (preview !== 'en' && (getPref() || location.protocol === 'file:')) return;
+    var alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
+    var targetHref = '/';
+    if (alt && alt.href) {
+      try { targetHref = new URL(alt.href).pathname; } catch (_) {}
+    }
+    var mountBanner = function () {
+      if (!header || document.querySelector('.geo-banner')) return;
+      var bar = document.createElement('div');
+      bar.className = 'geo-banner';
+      bar.setAttribute('role', 'region');
+      bar.setAttribute('lang', 'en');
+      bar.setAttribute('aria-label', 'Language suggestion');
+      var inner = document.createElement('div');
+      inner.className = 'geo-banner-in';
+      var msg = document.createElement('span');
+      msg.className = 'geo-banner-msg';
+      var strong = document.createElement('strong');
+      strong.textContent = '🌐 Prefer viewing Aurora Filtech in English?';
+      var sub = document.createElement('span');
+      sub.className = 'geo-banner-sub';
+      sub.textContent = ' Switch to the matching English technical page.';
+      msg.append(strong, sub);
+      var actions = document.createElement('div');
+      actions.className = 'geo-banner-actions';
+      var go = document.createElement('a');
+      go.className = 'geo-banner-cta';
+      go.href = targetHref;
+      go.setAttribute('hreflang', 'en');
+      go.textContent = 'Switch to English →';
+      go.addEventListener('click', function () { setPref('en'); });
+      var stay = document.createElement('button');
+      stay.type = 'button';
+      stay.className = 'geo-banner-stay';
+      stay.textContent = 'Seguir en Español';
+      var close = document.createElement('button');
+      close.type = 'button';
+      close.className = 'geo-banner-close';
+      close.setAttribute('aria-label', 'Dismiss language suggestion');
+      close.textContent = '×';
+      var dismiss = function () { setPref('es'); bar.remove(); };
+      stay.addEventListener('click', dismiss);
+      close.addEventListener('click', dismiss);
+      actions.append(go, stay, close);
+      inner.append(msg, actions);
+      bar.append(inner);
+      header.prepend(bar);
+    };
+    if (preview === 'en') { mountBanner(); return; }
+    var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(function (l) { return String(l).toLowerCase(); });
+    if (langs.some(function (l) { return l === 'es' || l.startsWith('es-'); })) return;
+    fetch('/api/geo', { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(4000) })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (info) { if (info && info.suggestLang === 'en') mountBanner(); })
+      .catch(function () {});
+  })();
   var form = document.querySelector('.cro-rfq-form');
   if (!form) return;
   var button = form.querySelector('button[type="submit"]');

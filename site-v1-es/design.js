@@ -672,6 +672,7 @@ ${body}
   <span>WhatsApp Ingeniero</span>
 </a>
 <script src="${PREFIX}/assets/app.js" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/api/*"}},{"not":{"href_matches":"/qfy-content/*"}}]},"eagerness":"moderate"}]}</script>
 </body>
 </html>`;
 }
